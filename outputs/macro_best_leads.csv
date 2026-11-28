@@ -1,0 +1,57 @@
+family,indicator,lag,corr,n
+Brake & Safety Systems,Auto_Production_YoY_Pct,2,0.5063018283548213,63
+Brake & Safety Systems,Fuel_Price_Index,2,-0.43205930208423315,63
+Brake & Safety Systems,Vehicle_Inventory_Days,11,0.4050389265118534,63
+Brake & Safety Systems,New_Vehicle_Orders_Index,12,-0.37722445606239763,63
+Brake & Safety Systems,Raw_Material_Cost_Index,1,-0.36812800524882494,63
+Brake & Safety Systems,Industrial_Util_Rate_Pct,9,-0.3560644050043985,63
+Brake & Safety Systems,ISM_Manufacturing_PMI,12,-0.3347684428404724,63
+Brake & Safety Systems,EV_Adoption_Index,12,-0.2588485808440409,63
+Chassis & Structural,Auto_Production_YoY_Pct,2,0.6227273543628916,63
+Chassis & Structural,New_Vehicle_Orders_Index,12,-0.5037068165186377,63
+Chassis & Structural,Industrial_Util_Rate_Pct,9,-0.4872413756697088,63
+Chassis & Structural,Raw_Material_Cost_Index,7,-0.47487640498179184,63
+Chassis & Structural,ISM_Manufacturing_PMI,12,-0.4688032684474506,63
+Chassis & Structural,Fuel_Price_Index,10,-0.4615076692654859,63
+Chassis & Structural,Vehicle_Inventory_Days,12,0.3148142739565714,63
+Chassis & Structural,EV_Adoption_Index,12,-0.10046498616256877,63
+Electrical Assemblies,New_Vehicle_Orders_Index,3,0.8181303583160477,63
+Electrical Assemblies,ISM_Manufacturing_PMI,4,0.7110770149977247,63
+Electrical Assemblies,Industrial_Util_Rate_Pct,9,-0.6367908289781021,63
+Electrical Assemblies,Auto_Production_YoY_Pct,6,0.422009965653046,63
+Electrical Assemblies,Fuel_Price_Index,11,-0.40744542040363463,63
+Electrical Assemblies,Raw_Material_Cost_Index,12,-0.36316621536764504,63
+Electrical Assemblies,Vehicle_Inventory_Days,8,-0.2574579215092209,63
+Electrical Assemblies,EV_Adoption_Index,12,-0.21972631910852666,63
+Hydraulic Systems,New_Vehicle_Orders_Index,3,0.7421341042743351,63
+Hydraulic Systems,ISM_Manufacturing_PMI,1,0.7247463245042427,63
+Hydraulic Systems,Industrial_Util_Rate_Pct,0,0.6249442728807381,63
+Hydraulic Systems,Raw_Material_Cost_Index,4,0.3903672449318629,63
+Hydraulic Systems,Vehicle_Inventory_Days,11,0.32339525017571896,63
+Hydraulic Systems,EV_Adoption_Index,0,0.29878293610108414,63
+Hydraulic Systems,Auto_Production_YoY_Pct,6,0.2895700908524374,63
+Hydraulic Systems,Fuel_Price_Index,12,-0.2819184559782291,63
+Powertrain Components,New_Vehicle_Orders_Index,4,0.6787741914834343,63
+Powertrain Components,Auto_Production_YoY_Pct,3,0.5845488474691668,63
+Powertrain Components,Industrial_Util_Rate_Pct,9,-0.5759051219571042,63
+Powertrain Components,ISM_Manufacturing_PMI,5,0.556692844313735,63
+Powertrain Components,Fuel_Price_Index,11,-0.43542891815593265,63
+Powertrain Components,Vehicle_Inventory_Days,8,-0.38727649237787315,63
+Powertrain Components,Raw_Material_Cost_Index,9,-0.24216597315054553,63
+Powertrain Components,EV_Adoption_Index,0,0.19017446684516132,63
+Precision Machined Parts,New_Vehicle_Orders_Index,3,0.6202255950627555,63
+Precision Machined Parts,ISM_Manufacturing_PMI,1,0.6103472040110415,63
+Precision Machined Parts,Industrial_Util_Rate_Pct,9,-0.5336562667084495,63
+Precision Machined Parts,Auto_Production_YoY_Pct,2,0.44115732160610954,63
+Precision Machined Parts,Vehicle_Inventory_Days,11,0.36100739126447073,63
+Precision Machined Parts,Fuel_Price_Index,10,-0.3433042320538184,63
+Precision Machined Parts,EV_Adoption_Index,0,0.24973483970876179,63
+Precision Machined Parts,Raw_Material_Cost_Index,12,-0.17448464603975736,63
+Thermal Management,Auto_Production_YoY_Pct,2,0.6175069202403484,63
+Thermal Management,ISM_Manufacturing_PMI,0,0.5007268805980242,63
+Thermal Management,Industrial_Util_Rate_Pct,9,-0.4640028736688315,63
+Thermal Management,New_Vehicle_Orders_Index,3,0.4580046198107052,63
+Thermal Management,Raw_Material_Cost_Index,7,-0.42156983380878643,63
+Thermal Management,Fuel_Price_Index,10,-0.386440350343959,63
+Thermal Management,Vehicle_Inventory_Days,11,0.38499284243540344,63
+Thermal Management,EV_Adoption_Index,12,-0.21109984694118064,63

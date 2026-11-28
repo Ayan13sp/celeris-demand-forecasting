@@ -1,0 +1,506 @@
+{
+  "generated": "2026-11-28T01:15:48",
+  "before_after": {
+    "train_rows_raw": 248248,
+    "train_rows_clean": 244565,
+    "sku_ids_raw": 2659,
+    "sku_ids_clean": 598,
+    "regions_raw": 31,
+    "regions_clean": 6,
+    "channels_raw": 17,
+    "channels_clean": 4,
+    "customers_raw": 220,
+    "customers_clean": 12,
+    "date_formats_raw": 29,
+    "date_formats_clean": 1,
+    "macro_rows_raw": 114,
+    "macro_rows_clean": 113,
+    "units_raw_total": 12217326.0,
+    "units_clean_total": 11703966.0,
+    "revenue_raw_total": 8823140484.84,
+    "revenue_clean_total": 8563764855.620001
+  },
+  "issues": [
+    {
+      "file": "train.csv",
+      "issue": "Exact duplicate rows",
+      "column": "*",
+      "rows_affected": 2946,
+      "action": "Dropped",
+      "category": "duplicate",
+      "examples": []
+    },
+    {
+      "file": "train.csv",
+      "issue": "Record_ID reloaded with different values",
+      "column": "Record_ID",
+      "rows_affected": 736,
+      "action": "Kept row with latest Load_Timestamp",
+      "category": "duplicate",
+      "examples": [
+        "CEL-0000068",
+        "CEL-0000260",
+        "CEL-0000331",
+        "CEL-0000634",
+        "CEL-0000759"
+      ]
+    },
+    {
+      "file": "train.csv",
+      "issue": "Non-standard Date format (e.g. 01/2019, Jan-2019, 2019-01-01)",
+      "column": "Date",
+      "rows_affected": 9821,
+      "action": "Parsed to YYYY-MM",
+      "category": "format",
+      "examples": [
+        "12/2020",
+        "Feb-2022",
+        "09/2022",
+        "Oct 2023",
+        "Jul-2019"
+      ]
+    },
+    {
+      "file": "train.csv",
+      "issue": "Year typo in Date (e.g. 2062 for 2026)",
+      "column": "Date",
+      "rows_affected": 30,
+      "action": "Year taken from Year column / Load_Timestamp",
+      "category": "error",
+      "examples": [
+        "2062-09",
+        "2062-08",
+        "2062-02",
+        "2062-06",
+        "2062-05"
+      ]
+    },
+    {
+      "file": "train.csv",
+      "issue": "Year/Month disagree with Date",
+      "column": "Year,Month",
+      "rows_affected": 246,
+      "action": "Trusted Date (business rule 1); Year/Month rebuilt",
+      "category": "error",
+      "examples": []
+    },
+    {
+      "file": "train.csv",
+      "issue": "SKU_ID formatting (case, spaces, _ separator, missing zero-padding)",
+      "column": "SKU_ID",
+      "rows_affected": 3683,
+      "action": "Normalised to AAA-NNN",
+      "category": "format",
+      "examples": [
+        "BSS_001",
+        "bss-001",
+        " BSS-001",
+        "BSS001",
+        " BSS-002"
+      ]
+    },
+    {
+      "file": "train.csv",
+      "issue": "Region label variants (EU, APAC, LATAM, case, trailing spaces)",
+      "column": "Region",
+      "rows_affected": 6117,
+      "action": "Mapped to 6 canonical regions",
+      "category": "format",
+      "examples": [
+        "north america",
+        "NA",
+        "North America ",
+        "APAC",
+        "india"
+      ]
+    },
+    {
+      "file": "train.csv",
+      "issue": "Sales_Channel label variants",
+      "column": "Sales_Channel",
+      "rows_affected": 3683,
+      "action": "Mapped to 4 canonical channels",
+      "category": "format",
+      "examples": [
+        "DIRECT OEM",
+        "aftermarket",
+        "After-market",
+        "AfterMarket",
+        "direct oem"
+      ]
+    },
+    {
+      "file": "train.csv",
+      "issue": "Customer_Name variants (case, double spaces, 'Inc.', typos)",
+      "column": "Customer_Name",
+      "rows_affected": 2455,
+      "action": "Fuzzy-matched to 12 canonical customers",
+      "category": "format",
+      "examples": [
+        "Solaris Automotive Inc.",
+        "Helios Auo Parts",
+        "Crestline Manufacturing Inc.",
+        "Solaris Autootive",
+        "Atlas Mideast Components Inc."
+      ]
+    },
+    {
+      "file": "train.csv",
+      "issue": "Missing Product_Family",
+      "column": "Product_Family",
+      "rows_affected": 1228,
+      "action": "Filled from sku_master",
+      "category": "missing",
+      "examples": []
+    },
+    {
+      "file": "train.csv",
+      "issue": "Missing SKU_Description",
+      "column": "SKU_Description",
+      "rows_affected": 982,
+      "action": "Filled from sku_master",
+      "category": "missing",
+      "examples": []
+    },
+    {
+      "file": "train.csv",
+      "issue": "Units_Sold written as '-' (no order)",
+      "column": "Units_Sold",
+      "rows_affected": 217,
+      "action": "Set to 0",
+      "category": "format",
+      "examples": []
+    },
+    {
+      "file": "train.csv",
+      "issue": "Units_Sold with thousands separator",
+      "column": "Units_Sold",
+      "rows_affected": 44,
+      "action": "Parsed",
+      "category": "format",
+      "examples": []
+    },
+    {
+      "file": "train.csv",
+      "issue": "Negative Units_Sold (sign error - stockout file shows positive shipments)",
+      "column": "Units_Sold",
+      "rows_affected": 491,
+      "action": "Absolute value",
+      "category": "error",
+      "examples": []
+    },
+    {
+      "file": "train.csv",
+      "issue": "Unit price in cents (x100)",
+      "column": "Unit_Price_USD",
+      "rows_affected": 614,
+      "action": "Replaced by SKU list price for the year (x1.06 surcharge Jul-Dec 2022)",
+      "category": "error",
+      "examples": [
+        "BSS-002 15222.0",
+        "BSS-002 15222.0",
+        "BSS-003 22152.0",
+        "BSS-004 37258.0",
+        "BSS-005 43995.0"
+      ]
+    },
+    {
+      "file": "train.csv",
+      "issue": "Unit price x10 (India rows)",
+      "column": "Unit_Price_USD",
+      "rows_affected": 385,
+      "action": "Replaced by SKU list price for the year (x1.06 surcharge Jul-Dec 2022)",
+      "category": "error",
+      "examples": [
+        "BSS-007 1334.8",
+        "BSS-007 1334.8",
+        "BSS-007 1334.8",
+        "BSS-007 1334.8",
+        "BSS-007 1334.8"
+      ]
+    },
+    {
+      "file": "train.csv",
+      "issue": "Unit price in EUR, not USD (Europe rows, x0.89)",
+      "column": "Unit_Price_USD",
+      "rows_affected": 498,
+      "action": "Replaced by SKU list price for the year (x1.06 surcharge Jul-Dec 2022)",
+      "category": "error",
+      "examples": [
+        "BSS-001 584.51",
+        "BSS-001 584.51",
+        "BSS-001 584.51",
+        "BSS-004 354.58",
+        "BSS-004 354.58"
+      ]
+    },
+    {
+      "file": "train.csv",
+      "issue": "Unit price 0 although units shipped",
+      "column": "Unit_Price_USD",
+      "rows_affected": 295,
+      "action": "Replaced by SKU list price for the year (x1.06 surcharge Jul-Dec 2022)",
+      "category": "error",
+      "examples": [
+        "BSS-001 0.0",
+        "BSS-006 0.0",
+        "BSS-007 0.0",
+        "BSS-007 0.0",
+        "BSS-010 0.0"
+      ]
+    },
+    {
+      "file": "train.csv",
+      "issue": "Units_Sold missing - recovered from Revenue / price",
+      "column": "Units_Sold",
+      "rows_affected": 2545,
+      "action": "Units = Revenue / list price",
+      "category": "missing",
+      "examples": []
+    },
+    {
+      "file": "train.csv",
+      "issue": "Units_Sold blank but price 0 and revenue 0/blank (no-order signature)",
+      "column": "Units_Sold",
+      "rows_affected": 450,
+      "action": "Set to 0 (same pattern as explicit zero rows)",
+      "category": "missing",
+      "examples": []
+    },
+    {
+      "file": "train.csv",
+      "issue": "Units_Sold missing and not recoverable",
+      "column": "Units_Sold",
+      "rows_affected": 332,
+      "action": "Left missing (treated as missing row, not zero)",
+      "category": "missing",
+      "examples": []
+    },
+    {
+      "file": "train.csv",
+      "issue": "Units_Sold scale error (x10 / x100, revenue confirms true units)",
+      "column": "Units_Sold",
+      "rows_affected": 368,
+      "action": "Units = Revenue / list price",
+      "category": "error",
+      "examples": [
+        "BSS-002 2700->27",
+        "BSS-003 2,440->244",
+        "BSS-003 1450->145",
+        "BSS-004 15,100->151",
+        "BSS-004 730->73"
+      ]
+    },
+    {
+      "file": "train.csv",
+      "issue": "Revenue_USD does not reconcile with units x price",
+      "column": "Revenue_USD",
+      "rows_affected": 1366,
+      "action": "Revenue recomputed = units x list price",
+      "category": "error",
+      "examples": []
+    },
+    {
+      "file": "train.csv",
+      "issue": "Revenue_USD missing",
+      "column": "Revenue_USD",
+      "rows_affected": 48,
+      "action": "Recomputed",
+      "category": "missing",
+      "examples": []
+    },
+    {
+      "file": "train.csv",
+      "issue": "Missing Region - inferred from SKU, customer and the one empty slot that month",
+      "column": "Region",
+      "rows_affected": 736,
+      "action": "Region filled",
+      "category": "missing",
+      "examples": []
+    },
+    {
+      "file": "train.csv",
+      "issue": "Missing Region - ambiguous",
+      "column": "Region",
+      "rows_affected": 1,
+      "action": "Dropped",
+      "category": "missing",
+      "examples": []
+    },
+    {
+      "file": "sku_master.csv",
+      "issue": "Business_Unit contradicts family (and transactions)",
+      "column": "Business_Unit",
+      "rows_affected": 1,
+      "action": "Set BU from family mapping",
+      "category": "master_conflict",
+      "examples": [
+        "PMP-004"
+      ]
+    },
+    {
+      "file": "sku_master.csv",
+      "issue": "Sales recorded before master Launch_Date",
+      "column": "Launch_Date",
+      "rows_affected": 1,
+      "action": "Launch_Date set to first sale month (transactions are evidence of earlier launch)",
+      "category": "master_conflict",
+      "examples": [
+        "BSS-018 master 2025-06 vs first sale 2025-02"
+      ]
+    },
+    {
+      "file": "macro_indicators.csv",
+      "issue": "Auto_Production_YoY_Pct stored as a fraction instead of percent",
+      "column": "Auto_Production_YoY_Pct",
+      "rows_affected": 12,
+      "action": "Multiplied by 100",
+      "category": "unit",
+      "examples": [
+        "2019-01",
+        "2019-02",
+        "2019-03",
+        "2019-04",
+        "2019-05"
+      ]
+    },
+    {
+      "file": "macro_indicators.csv",
+      "issue": "PMI decimal shift (e.g. 4.79 for 47.9)",
+      "column": "ISM_Manufacturing_PMI",
+      "rows_affected": 1,
+      "action": "x10",
+      "category": "unit",
+      "examples": [
+        "2023-05"
+      ]
+    },
+    {
+      "file": "macro_indicators.csv",
+      "issue": "Duplicate month with conflicting values",
+      "column": "Date",
+      "rows_affected": 2,
+      "action": "Averaged the two rows",
+      "category": "duplicate",
+      "examples": [
+        "2022-06"
+      ]
+    },
+    {
+      "file": "macro_indicators.csv",
+      "issue": "Missing indicator values",
+      "column": "Vehicle_Inventory_Days,New_Vehicle_Orders_Index,Industrial_Util_Rate_Pct,Fuel_Price_Index,EV_Adoption_Index",
+      "rows_affected": 5,
+      "action": "Linear interpolation in time",
+      "category": "missing",
+      "examples": [
+        "2019-07:Vehicle_Inventory_Days",
+        "2020-09:Fuel_Price_Index",
+        "2021-02:Industrial_Util_Rate_Pct",
+        "2023-08:New_Vehicle_Orders_Index",
+        "2024-11:EV_Adoption_Index"
+      ]
+    },
+    {
+      "file": "inventory_stockouts.csv",
+      "issue": "Fill_Rate_Pct differs from Shipped/(Requested+Carried_In) by >0.5pt",
+      "column": "Fill_Rate_Pct",
+      "rows_affected": 4681,
+      "action": "Kept reported value (looks like the planned allocation %); added Fill_Rate_Calc_Pct",
+      "category": "warning",
+      "examples": []
+    },
+    {
+      "file": "inventory_stockouts.csv",
+      "issue": "Stockout row with zero requested units",
+      "column": "Requested_Units",
+      "rows_affected": 825,
+      "action": "Kept (no demand to correct)",
+      "category": "warning",
+      "examples": []
+    }
+  ],
+  "anomaly_summary": [
+    {
+      "classification": "account_change",
+      "type": "Customer switch",
+      "n": 23
+    },
+    {
+      "classification": "account_change",
+      "type": "Lost account",
+      "n": 16
+    },
+    {
+      "classification": "account_change",
+      "type": "Ordering-cycle change",
+      "n": 27
+    },
+    {
+      "classification": "data_gap",
+      "type": "Missing row",
+      "n": 973
+    },
+    {
+      "classification": "real_event",
+      "type": "Backorder catch-up",
+      "n": 1048
+    },
+    {
+      "classification": "real_event",
+      "type": "Customer event (strike)",
+      "n": 91
+    },
+    {
+      "classification": "real_event",
+      "type": "Disruption (COVID-19)",
+      "n": 5
+    },
+    {
+      "classification": "real_event",
+      "type": "Holiday / plant shutdown zero",
+      "n": 625
+    },
+    {
+      "classification": "real_event",
+      "type": "Logistics delay (Red Sea)",
+      "n": 270
+    },
+    {
+      "classification": "real_event",
+      "type": "One-off order spike",
+      "n": 454
+    },
+    {
+      "classification": "real_event",
+      "type": "Pay-back after pre-buy",
+      "n": 1
+    },
+    {
+      "classification": "real_event",
+      "type": "Pre-buy before price rise",
+      "n": 1
+    },
+    {
+      "classification": "real_event",
+      "type": "Stockout (in file)",
+      "n": 5830
+    },
+    {
+      "classification": "real_event",
+      "type": "Stockout (not in file, estimated)",
+      "n": 1643
+    },
+    {
+      "classification": "suspect",
+      "type": "Unexplained dip",
+      "n": 1620
+    }
+  ],
+  "checks": {
+    "one_row_per_key": true,
+    "revenue_reconciles": true,
+    "submission_rows_match_test": true,
+    "submission_non_negative_int": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "all": {
+    "wape_realised_macro": 0.2894737511036008,
+    "wape_frozen_macro": 0.28879689594445074,
+    "bias_frozen_macro": -0.04168618486895844,
+    "wape_seasonal_naive": 0.3737446092505505
+  },
+  "2023-03": {
+    "wape_realised_macro": 0.3122772810023712,
+    "wape_frozen_macro": 0.3130836050724631,
+    "bias_frozen_macro": -0.026933344163755094,
+    "wape_seasonal_naive": 0.3896825082768155
+  },
+  "2024-03": {
+    "wape_realised_macro": 0.2783352951015495,
+    "wape_frozen_macro": 0.27806982222580584,
+    "bias_frozen_macro": -0.08597800842028142,
+    "wape_seasonal_naive": 0.362191113518485
+  },
+  "2025-03": {
+    "wape_realised_macro": 0.2791990328976715,
+    "wape_frozen_macro": 0.27670434533895144,
+    "bias_frozen_macro": -0.010800333280518954,
+    "wape_seasonal_naive": 0.3703774178195828
+  }
+}

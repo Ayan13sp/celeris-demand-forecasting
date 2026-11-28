@@ -1,0 +1,7 @@
+# Dashboard-only dependencies (used by Streamlit Community Cloud, which reads the
+# requirements file next to the app first). The full pipeline uses ../requirements.txt.
+streamlit==1.67.0
+pandas==3.1.1
+numpy==2.4.6
+plotly==7.2.0
+pyarrow==26.0.1

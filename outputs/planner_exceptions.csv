@@ -1,0 +1,285 @@
+SKU_ID,Region,last12,next12_p50,change_pct,band_width_pct,reason
+BSS-001,Asia Pacific,757.0,565.8532017311388,-25.250567803019976,79.48846337587362,Next 12m -25% vs last 12m
+BSS-008,North America,3577.0,2266.5319001291746,-36.63595470704013,98.36156453609152,Next 12m -37% vs last 12m
+BSS-012,Asia Pacific,84.0,551.2561796949451,556.2573567796966,99.789756720496,Next 12m +556% vs last 12m
+BSS-012,Europe,104.0,573.3386927104343,451.28720452926376,99.81536151852228,Next 12m +451% vs last 12m
+BSS-012,Latin America,131.0,640.5116895667745,388.9402210433393,92.00604668741457,Next 12m +389% vs last 12m
+BSS-012,North America,194.0,965.712562105042,397.78998046651657,81.93853620267414,Next 12m +398% vs last 12m
+BSS-034,North America,68.0,0.0,-100.0,,Next 12m -100% vs last 12m
+BSS-040,Europe,1047.0,733.7532142154291,-29.91850867092367,72.57748579363634,Next 12m -30% vs last 12m
+BSS-056,North America,1049.0,768.9745839879373,-26.694510582656118,72.85208684665656,Next 12m -27% vs last 12m
+BSS-057,Latin America,766.0,1016.8934021671092,32.75370785471401,88.4807857991023,Next 12m +33% vs last 12m
+BSS-063,Middle East & Africa,414.0,297.1073479379873,-28.234940111597272,107.51157616243727,Next 12m -28% vs last 12m
+BSS-070,Europe,857.0,1102.4960975822394,28.645985715547194,65.79018140717754,Next 12m +29% vs last 12m
+BSS-071,India,527.0,665.8864964390248,26.354173897348154,89.11213575253142,Next 12m +26% vs last 12m
+BSS-082,India,160.0,0.0,-100.0,,Next 12m -100% vs last 12m
+CSS-011,Middle East & Africa,308.0,300.07225130263413,-2.5739443822616503,155.92124584575328,Very uncertain (P10-P90 wider than 1.5x P50)
+CSS-011,North America,477.0,601.1972433637106,26.037157937884835,76.08851958016268,Next 12m +26% vs last 12m
+CSS-012,Europe,833.0,1097.9192428171189,31.80303035019434,64.44853549207387,Next 12m +32% vs last 12m
+CSS-012,North America,411.0,516.7906845688311,25.739825929156,77.092386868305,Next 12m +26% vs last 12m
+CSS-013,India,551.0,689.3400411542659,25.107085508941186,78.98381636828071,Next 12m +25% vs last 12m
+CSS-023,North America,709.0,503.75300608545166,-28.948800270035026,73.76036879977116,Next 12m -29% vs last 12m
+CSS-033,Asia Pacific,618.0,400.00533918211033,-35.274216960823566,100.19063731364874,Next 12m -35% vs last 12m
+CSS-036,North America,523.0,295.724681911875,-43.456083764459855,78.22083620074028,Next 12m -43% vs last 12m
+CSS-044,Asia Pacific,507.0,314.27845749619223,-38.012138560908824,87.71481046994082,Next 12m -38% vs last 12m
+CSS-044,Europe,482.0,289.6871290201695,-39.89893588793164,92.8678424078526,Next 12m -40% vs last 12m
+CSS-049,Asia Pacific,196.0,255.90156635027196,30.56202364809795,102.56676256582088,Next 12m +31% vs last 12m
+CSS-057,Europe,222.0,277.7242870159034,25.101030187343888,91.11426099052225,Next 12m +25% vs last 12m
+CSS-069,North America,235.0,297.0566400007854,26.407080851398046,81.58486094771933,Next 12m +26% vs last 12m
+CSS-070,Middle East & Africa,425.0,551.8881676602269,29.856039449465154,102.9586831187876,Next 12m +30% vs last 12m
+CSS-071,Asia Pacific,500.0,635.304350053648,27.06087001072961,74.39239305203525,Next 12m +27% vs last 12m
+CSS-071,Latin America,547.0,726.856886463698,32.880600816032526,88.39887363684429,Next 12m +33% vs last 12m
+CSS-072,North America,238.0,304.61740922811185,27.9905080790386,83.61499912433584,Next 12m +28% vs last 12m
+CSS-080,Latin America,609.0,801.2643796660619,31.570505692292606,93.3579021646881,Next 12m +32% vs last 12m
+CSS-081,Middle East & Africa,464.0,317.1685162355408,-31.64471632854725,101.45703483836296,Next 12m -32% vs last 12m
+CSS-084,Asia Pacific,1175.0,588.7865943504321,-49.89050260847387,81.71336129461623,Next 12m -50% vs last 12m
+CSS-085,Europe,60.0,0.0,-100.0,,Next 12m -100% vs last 12m
+ELA-005,India,337.0,429.81143715754695,27.540485803426385,79.7459148611034,Next 12m +28% vs last 12m
+ELA-006,Latin America,451.0,316.895368185764,-29.734951621781814,92.27234344331065,Next 12m -30% vs last 12m
+ELA-013,India,432.0,563.6574937708143,30.476271706207015,78.76425306776709,Next 12m +30% vs last 12m
+ELA-017,Asia Pacific,138.0,423.7109474889658,207.03691847026508,94.70745667314809,Next 12m +207% vs last 12m
+ELA-017,Europe,181.0,456.91016559765797,152.43655557881658,142.30341564198318,Next 12m +152% vs last 12m
+ELA-017,India,61.0,197.3222832238908,223.47915282605047,125.30933861694058,Next 12m +223% vs last 12m
+ELA-017,Latin America,94.0,268.2094471772317,185.32919912471456,180.99909099627368,Next 12m +185% vs last 12m; Very uncertain (P10-P90 wider than 1.5x P50)
+ELA-017,Middle East & Africa,49.0,147.7370764032914,201.50423755773755,171.8152832452746,Next 12m +202% vs last 12m; Very uncertain (P10-P90 wider than 1.5x P50)
+ELA-017,North America,130.0,385.84236750792616,196.8018211599432,97.85862101772251,Next 12m +197% vs last 12m
+ELA-023,Asia Pacific,205.0,143.90752753572264,-29.8012060801353,88.79069007283235,Next 12m -30% vs last 12m
+ELA-023,North America,486.0,332.79961865232076,-31.52271221145664,77.72811182399741,Next 12m -32% vs last 12m
+ELA-025,Europe,392.0,507.38484010931586,29.434908191151997,80.95524834032183,Next 12m +29% vs last 12m
+ELA-025,India,392.0,497.9322996708255,27.02354583439426,84.94994647192709,Next 12m +27% vs last 12m
+ELA-025,North America,130.0,169.8792601378507,30.67635395219286,81.2614022628302,Next 12m +31% vs last 12m
+ELA-028,Middle East & Africa,171.0,227.6227043661901,33.11269261180707,94.15671923820908,Next 12m +33% vs last 12m
+ELA-029,Asia Pacific,235.0,299.98205773927634,27.651939463521845,100.98324375127093,Next 12m +28% vs last 12m
+ELA-031,Europe,630.0,450.9701158543673,-28.417441927878208,71.65602345454342,Next 12m -28% vs last 12m
+ELA-035,Middle East & Africa,72.0,82.34721113311981,14.371126573777527,154.1617466212753,Very uncertain (P10-P90 wider than 1.5x P50)
+ELA-045,India,549.0,395.18954837218996,-28.01647570634063,84.0431639474003,Next 12m -28% vs last 12m
+ELA-049,Europe,381.0,224.3271612810334,-41.12147997873139,81.31795847147532,Next 12m -41% vs last 12m
+ELA-055,Latin America,91.0,0.0,-100.0,,Next 12m -100% vs last 12m
+ELA-058,Middle East & Africa,164.0,209.76395450581268,27.904850308422358,119.84548769460085,Next 12m +28% vs last 12m
+ELA-061,Asia Pacific,138.0,130.9596202574656,-5.101724451111888,159.2810255154576,Very uncertain (P10-P90 wider than 1.5x P50)
+ELA-065,India,180.0,234.22063256900466,30.122573649447038,98.13820979307961,Next 12m +30% vs last 12m
+ELA-067,Middle East & Africa,87.0,112.167803425848,28.928509684882762,112.98667341395445,Next 12m +29% vs last 12m
+ELA-070,Europe,250.0,314.1895606485833,25.675824259433334,85.23765465937034,Next 12m +26% vs last 12m
+ELA-071,Latin America,238.0,318.76436536903765,33.93460729791498,88.42402477986865,Next 12m +34% vs last 12m
+ELA-073,Asia Pacific,223.0,285.770689522458,28.148291265676217,88.52131162987543,Next 12m +28% vs last 12m
+ELA-074,Europe,204.0,269.28689052546883,32.003377708563164,82.15151780383125,Next 12m +32% vs last 12m
+ELA-074,India,263.0,334.8657849835396,27.325393529862964,83.84938256311841,Next 12m +27% vs last 12m
+ELA-074,North America,214.0,267.8658316117357,25.17094935127837,77.48412330026672,Next 12m +25% vs last 12m
+HYD-001,Latin America,51.0,64.5401786801491,26.549369961076664,141.57806007711844,Next 12m +27% vs last 12m
+HYD-002,Europe,410.0,559.8077612734764,36.538478359384506,79.56216965205618,Next 12m +37% vs last 12m
+HYD-014,Middle East & Africa,72.0,70.9151877347703,-1.5066837017079227,152.07496203669677,Very uncertain (P10-P90 wider than 1.5x P50)
+HYD-028,Europe,515.0,348.46723871871114,-32.33645850122113,70.38580866214075,Next 12m -32% vs last 12m
+HYD-032,Latin America,506.0,645.285499854882,27.526778627447037,93.09685637701341,Next 12m +28% vs last 12m
+HYD-036,Europe,302.0,218.60747560649506,-27.613418673346,83.78096141002564,Next 12m -28% vs last 12m
+HYD-048,Europe,726.0,509.16140394973525,-29.86757521353509,71.9589347514791,Next 12m -30% vs last 12m
+HYD-050,India,125.0,172.1013445702791,37.68107565622329,101.50277892825665,Next 12m +38% vs last 12m
+HYD-069,Latin America,1339.0,943.2337917707562,-29.556849008905438,81.51498295695811,Next 12m -30% vs last 12m
+HYD-069,Middle East & Africa,139.0,181.1338825550083,30.312145723027562,100.87823942161992,Next 12m +30% vs last 12m
+HYD-071,Middle East & Africa,178.0,226.64238036341817,27.327179979448402,97.24816218231146,Next 12m +27% vs last 12m
+HYD-075,Latin America,584.0,393.0981335411183,-32.68867576350715,92.81143844392776,Next 12m -33% vs last 12m
+HYD-077,Europe,251.0,356.54259713504945,42.048843480099386,76.09400727788255,Next 12m +42% vs last 12m
+HYD-081,Middle East & Africa,189.0,270.99642676991755,43.384352788316164,83.65450430107347,Next 12m +43% vs last 12m
+PMP-003,Asia Pacific,946.0,503.7874167028438,-46.74551620477339,81.07060904687859,Next 12m -47% vs last 12m
+PMP-003,Europe,629.0,367.1288491720454,-41.632933358975286,83.0931627637123,Next 12m -42% vs last 12m
+PMP-003,India,1057.0,567.9427268108077,-46.26842698100211,91.54379039198272,Next 12m -46% vs last 12m
+PMP-003,Latin America,382.0,220.50132462320045,-42.277140150994654,101.84894610980255,Next 12m -42% vs last 12m
+PMP-003,Middle East & Africa,293.0,173.14498287606588,-40.906149189056016,115.49718126227194,Next 12m -41% vs last 12m
+PMP-003,North America,474.0,293.1502200509229,-38.15396201457323,75.8266099323508,Next 12m -38% vs last 12m
+PMP-006,India,294.0,385.07784353648003,30.9788583457415,82.90739024574025,Next 12m +31% vs last 12m
+PMP-006,Middle East & Africa,200.0,257.3885595815053,28.694279790752653,93.27036806236805,Next 12m +29% vs last 12m
+PMP-019,Europe,31.0,267.10266317499304,761.6214941128808,145.28792421300275,Next 12m +762% vs last 12m
+PMP-019,Middle East & Africa,25.0,197.8974911929634,691.5899647718536,161.49351721355006,Next 12m +692% vs last 12m; Very uncertain (P10-P90 wider than 1.5x P50)
+PMP-019,North America,37.0,280.64618053589226,658.5031906375466,136.03291335533564,Next 12m +659% vs last 12m
+PMP-022,India,118.0,0.0,-100.0,,Next 12m -100% vs last 12m
+PMP-028,North America,1306.0,645.230007778981,-50.59494580559105,77.85988161502861,Next 12m -51% vs last 12m
+PMP-039,Middle East & Africa,129.0,173.00255313323132,34.11050630483048,99.2998385053008,Next 12m +34% vs last 12m
+PMP-040,Middle East & Africa,148.0,107.56938795715716,-27.317981110028946,128.4670278901365,Next 12m -27% vs last 12m
+PMP-053,India,785.0,489.4729181110671,-37.64676202406789,88.4468651591791,Next 12m -38% vs last 12m
+PMP-058,Middle East & Africa,175.0,226.32183378475432,29.326762162716747,106.5813862625249,Next 12m +29% vs last 12m
+PMP-064,North America,252.0,324.0381546149963,28.58656929166521,91.17386207793807,Next 12m +29% vs last 12m
+PMP-071,Middle East & Africa,191.0,241.945386676999,26.672977317800516,99.36488247955776,Next 12m +27% vs last 12m
+PMP-072,Europe,267.0,352.5816824768608,32.053064598075196,77.71415182614419,Next 12m +32% vs last 12m
+PMP-081,Asia Pacific,653.0,478.3879178588345,-26.739981951173885,78.32865242898687,Next 12m -27% vs last 12m
+PMP-082,North America,658.0,472.38992668952466,-28.20821782833972,87.21681427803023,Next 12m -28% vs last 12m
+PTC-005,Asia Pacific,644.0,196.8914344044893,-69.42679589992402,107.06679211660892,Next 12m -69% vs last 12m
+PTC-005,Europe,470.0,178.9612873555799,-61.92313034987662,93.23217435098317,Next 12m -62% vs last 12m
+PTC-005,India,919.0,413.09736033311725,-55.04925350020486,77.85482514527513,Next 12m -55% vs last 12m
+PTC-005,Latin America,91.0,28.3889125596603,-68.80339279158208,153.808999705239,Next 12m -69% vs last 12m; Very uncertain (P10-P90 wider than 1.5x P50)
+PTC-005,Middle East & Africa,543.0,154.31005299748642,-71.5819423577373,128.44193020504076,Next 12m -72% vs last 12m
+PTC-005,North America,1108.0,418.0177265063344,-62.27276836585429,81.16910522809071,Next 12m -62% vs last 12m
+PTC-008,Europe,375.0,506.9576939340126,35.18871838240336,81.02725917952841,Next 12m +35% vs last 12m
+PTC-010,Latin America,28.0,31.511350015266597,12.540535768809269,154.57947113728144,Very uncertain (P10-P90 wider than 1.5x P50)
+PTC-010,Middle East & Africa,39.0,48.989904521828066,25.615139799559138,143.04440306715696,Next 12m +26% vs last 12m
+PTC-016,Europe,457.0,605.6271150848005,32.522344657505585,93.87156043813475,Next 12m +33% vs last 12m
+PTC-021,India,3354.0,2456.038149272017,-26.772863766487266,88.44446552097027,Next 12m -27% vs last 12m
+PTC-032,India,787.0,504.84294972417104,-35.85223002234167,84.10723873500721,Next 12m -36% vs last 12m
+PTC-035,India,291.0,373.8799975746871,28.48109882291652,74.00130737940239,Next 12m +28% vs last 12m
+PTC-044,Europe,409.0,258.1047291317849,-36.8937092587323,74.78321578084747,Next 12m -37% vs last 12m
+PTC-054,India,360.0,157.6883299408326,-56.1976861275465,96.98088028543785,Next 12m -56% vs last 12m
+PTC-067,Middle East & Africa,344.0,203.53349558080117,-40.83328616837175,106.10165400837502,Next 12m -41% vs last 12m
+PTC-068,India,716.0,510.75290990286186,-28.665794706304215,93.01490171178833,Next 12m -29% vs last 12m
+PTC-070,India,318.0,423.3764626073507,33.13725239224865,85.207202324111,Next 12m +33% vs last 12m
+PTC-070,North America,232.0,291.23321558339444,25.531558441118296,78.74450710442902,Next 12m +26% vs last 12m
+THM-011,Asia Pacific,111.0,384.34475636347054,246.25653726438784,121.18423544044693,Next 12m +246% vs last 12m
+THM-011,Europe,51.0,206.9337053200273,305.75236337260253,122.64537403790362,Next 12m +306% vs last 12m
+THM-011,India,63.0,245.550342591983,289.76244855870317,117.86548707061038,Next 12m +290% vs last 12m
+THM-011,Middle East & Africa,58.0,227.407954770366,292.08268063856207,122.36177920968359,Next 12m +292% vs last 12m
+THM-011,North America,139.0,390.77462368285734,181.13282279342252,154.6496678312753,Next 12m +181% vs last 12m; Very uncertain (P10-P90 wider than 1.5x P50)
+THM-030,India,684.0,920.1653425043177,34.527096857356376,74.82277730387804,Next 12m +35% vs last 12m
+THM-032,Europe,1901.0,1374.567616647439,-27.69239260139721,90.23550061750063,Next 12m -28% vs last 12m
+THM-032,Latin America,1225.0,909.5611388176419,-25.750111116927187,91.16563312380451,Next 12m -26% vs last 12m
+THM-057,India,385.0,499.46874295260295,29.732141026650115,85.97697635069754,Next 12m +30% vs last 12m
+THM-061,Asia Pacific,545.0,689.5059332000471,26.51485012844901,86.66743821869015,Next 12m +27% vs last 12m
+THM-062,Europe,205.0,263.73765312401565,28.652513719032036,87.27553552149763,Next 12m +29% vs last 12m
+THM-062,India,1112.0,1394.9459245683192,25.444777389237338,68.57524814155309,Next 12m +25% vs last 12m
+THM-063,North America,319.0,402.9610432506679,26.320076254127866,84.29804276220011,Next 12m +26% vs last 12m
+THM-065,Latin America,784.0,986.5887438000029,25.840400994898328,81.50764458112046,Next 12m +26% vs last 12m
+THM-075,India,574.0,383.6774590062138,-33.15723710693139,81.83927881464001,Next 12m -33% vs last 12m
+THM-079,Europe,396.0,523.6063787882781,32.22383302734295,71.50477247020049,Next 12m +32% vs last 12m
+THM-079,Middle East & Africa,187.0,238.75870945809118,27.67845425566373,104.08603529809369,Next 12m +28% vs last 12m
+THM-080,North America,584.0,732.9447617251087,25.50424002142273,79.60339713245725,Next 12m +26% vs last 12m
+BSS-001,Asia Pacific,,,,,Customer switch: Account moved from Helios Auto Parts to Crestline Manufacturing
+BSS-008,India,,,,,"Ordering-cycle change: Customer ordered every 1 month(s) early on, every 2 month(s) recently"
+BSS-014,Europe,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+BSS-019,India,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+BSS-024,Asia Pacific,,,,,Customer switch: Account moved from Solaris Automotive to Meridian Assembly
+BSS-034,North America,,,,,Lost account: No orders since 2025-11 although the series is still active
+BSS-050,North America,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+BSS-069,Asia Pacific,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+BSS-073,North America,,,,,"Ordering-cycle change: Customer ordered every 1 month(s) early on, every 2 month(s) recently"
+BSS-081,North America,,,,,Customer switch: Account moved from Nexon Motor Group to Apex Tier One
+BSS-082,Asia Pacific,,,,,"Ordering-cycle change: Customer ordered every 1 month(s) early on, every 3 month(s) recently"
+BSS-082,India,,,,,Lost account: No orders since 2025-12 although the series is still active
+CSS-020,North America,,,,,"Ordering-cycle change: Customer ordered every 1 month(s) early on, every 2 month(s) recently"
+CSS-045,India,,,,,Lost account: No orders since 2025-10 although the series is still active
+CSS-059,Asia Pacific,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+CSS-060,Latin America,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+CSS-062,Asia Pacific,,,,,Lost account: No orders since 2025-09 although the series is still active
+CSS-066,Latin America,,,,,Customer switch: Account moved from Helios Auto Parts to Apex Tier One
+CSS-085,Europe,,,,,Lost account: No orders since 2025-11 although the series is still active
+CSS-085,India,,,,,Customer switch: Account moved from Crestline Manufacturing to Helios Auto Parts
+ELA-023,Europe,,,,,Customer switch: Account moved from Apex Tier One to Quantum Drive Systems
+ELA-035,Europe,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+ELA-040,North America,,,,,Lost account: No orders since 2025-07 although the series is still active
+ELA-053,India,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+ELA-055,Latin America,,,,,Lost account: No orders since 2025-12 although the series is still active
+ELA-058,Europe,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+ELA-063,India,,,,,Customer switch: Account moved from Quantum Drive Systems to Apex Tier One
+ELA-068,Asia Pacific,,,,,"Ordering-cycle change: Customer ordered every 1 month(s) early on, every 2 month(s) recently"
+ELA-078,Latin America,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+ELA-084,India,,,,,Lost account: No orders since 2025-10 although the series is still active
+ELA-086,Latin America,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+HYD-001,Asia Pacific,,,,,Customer switch: Account moved from Meridian Assembly to Orion Driveline
+HYD-009,Europe,,,,,Customer switch: Account moved from Nexon Motor Group to Apex Tier One
+HYD-013,North America,,,,,Customer switch: Account moved from Nexon Motor Group to Crestline Manufacturing
+HYD-016,Latin America,,,,,"Ordering-cycle change: Customer ordered every 1 month(s) early on, every 3 month(s) recently"
+HYD-024,Latin America,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+HYD-037,Europe,,,,,"Ordering-cycle change: Customer ordered every 1 month(s) early on, every 2 month(s) recently"
+HYD-055,Asia Pacific,,,,,Customer switch: Account moved from Orion Driveline to Helios Auto Parts
+HYD-059,India,,,,,Customer switch: Account moved from Crestline Manufacturing to Vantara Auto
+HYD-061,Europe,,,,,Lost account: No orders since 2025-10 although the series is still active
+HYD-081,North America,,,,,Lost account: No orders since 2025-03 although the series is still active
+PMP-009,Asia Pacific,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+PMP-015,Europe,,,,,Customer switch: Account moved from Crestline Manufacturing to Apex Tier One
+PMP-022,India,,,,,Lost account: No orders since 2025-12 although the series is still active
+PMP-032,Europe,,,,,Customer switch: Account moved from Solaris Automotive to Quantum Drive Systems
+PMP-040,India,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+PMP-047,North America,,,,,Customer switch: Account moved from Vantara Auto to Solaris Automotive
+PMP-074,India,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+PMP-074,Latin America,,,,,Customer switch: Account moved from Orion Driveline to Apex Tier One
+PMP-076,India,,,,,Lost account: No orders since 2025-10 although the series is still active
+PMP-083,Latin America,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+PTC-002,North America,,,,,Lost account: No orders since 2025-05 although the series is still active
+PTC-003,Europe,,,,,Lost account: No orders since 2025-10 although the series is still active
+PTC-007,North America,,,,,"Ordering-cycle change: Customer ordered every 1 month(s) early on, every 2 month(s) recently"
+PTC-034,India,,,,,Customer switch: Account moved from Nexon Motor Group to Meridian Assembly
+PTC-038,North America,,,,,Lost account: No orders since 2025-10 although the series is still active
+PTC-050,Europe,,,,,Customer switch: Account moved from Helios Auto Parts to Quantum Drive Systems
+PTC-058,Latin America,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+PTC-082,Europe,,,,,"Ordering-cycle change: Customer ordered every 1 month(s) early on, every 3 month(s) recently"
+THM-003,Latin America,,,,,Customer switch: Account moved from Meridian Assembly to Solaris Automotive
+THM-015,North America,,,,,Lost account: No orders since 2025-06 although the series is still active
+THM-017,Europe,,,,,Customer switch: Account moved from Solaris Automotive to Nexon Motor Group
+THM-020,India,,,,,Customer switch: Account moved from Orion Driveline to Crestline Manufacturing
+THM-026,Latin America,,,,,Customer switch: Account moved from Vantara Auto to Quantum Drive Systems
+THM-044,Latin America,,,,,"Ordering-cycle change: Customer ordered every 3 month(s) early on, every 1 month(s) recently"
+THM-047,India,,,,,Customer switch: Account moved from Apex Tier One to Helios Auto Parts
+BSS-005,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+BSS-010,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+BSS-019,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+BSS-035,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+BSS-037,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+BSS-049,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+BSS-052,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+BSS-073,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+BSS-079,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+BSS-083,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+CSS-008,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+CSS-019,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+CSS-020,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+CSS-021,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+CSS-026,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+CSS-030,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+CSS-036,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+CSS-042,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+CSS-046,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+CSS-052,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+CSS-084,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+ELA-013,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+ELA-031,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+ELA-086,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+HYD-004,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+HYD-009,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+HYD-011,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+HYD-014,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+HYD-016,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+HYD-022,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+HYD-027,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+HYD-031,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+HYD-037,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+HYD-052,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+HYD-061,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+HYD-062,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+HYD-063,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+PMP-003,Asia Pacific,,,,,"Lifecycle / event rule in window: after EOL, successor PMP-020 launched"
+PMP-003,Europe,,,,,"Lifecycle / event rule in window: after EOL, successor PMP-020 launched"
+PMP-003,India,,,,,"Lifecycle / event rule in window: after EOL, successor PMP-020 launched"
+PMP-003,Latin America,,,,,"Lifecycle / event rule in window: after EOL, successor PMP-020 launched"
+PMP-003,Middle East & Africa,,,,,"Lifecycle / event rule in window: after EOL, successor PMP-020 launched"
+PMP-003,North America,,,,,"Lifecycle / event rule in window: after EOL, successor PMP-020 launched"
+PMP-013,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+PMP-036,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+PMP-046,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+PMP-048,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+PMP-054,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+PMP-058,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+PMP-068,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+PTC-005,Asia Pacific,,,,,"Lifecycle / event rule in window: after EOL, successor PTC-029 launched"
+PTC-005,Europe,,,,,"Lifecycle / event rule in window: after EOL, successor PTC-029 launched"
+PTC-005,India,,,,,"Lifecycle / event rule in window: after EOL, successor PTC-029 launched"
+PTC-005,Latin America,,,,,"Lifecycle / event rule in window: after EOL, successor PTC-029 launched"
+PTC-005,Middle East & Africa,,,,,"Lifecycle / event rule in window: after EOL, successor PTC-029 launched"
+PTC-005,North America,,,,,"Lifecycle / event rule in window: after EOL, successor PTC-029 launched"
+PTC-007,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+PTC-017,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+PTC-041,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+PTC-049,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+PTC-057,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+PTC-079,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+PTC-085,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+THM-001,Asia Pacific,,,,,"Lifecycle / event rule in window: after EOL, successor THM-012 launched"
+THM-001,Europe,,,,,"Lifecycle / event rule in window: after EOL, successor THM-012 launched"
+THM-001,India,,,,,"Lifecycle / event rule in window: after EOL, successor THM-012 launched"
+THM-001,Latin America,,,,,"Lifecycle / event rule in window: after EOL, successor THM-012 launched"
+THM-001,Middle East & Africa,,,,,"Lifecycle / event rule in window: after EOL, successor THM-012 launched"
+THM-001,North America,,,,,"Lifecycle / event rule in window: after EOL, successor THM-012 launched"
+THM-011,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+THM-036,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+THM-046,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+THM-049,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+THM-050,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+THM-051,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+THM-059,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+THM-064,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+THM-065,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)
+THM-074,North America,,,,,Lifecycle / event rule in window: Orion NA retooling (EV-062)

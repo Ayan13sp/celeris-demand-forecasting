@@ -1,0 +1,35 @@
+file,issue,column,rows_affected,action,category,examples
+train.csv,Exact duplicate rows,*,2946,Dropped,duplicate,[]
+train.csv,Record_ID reloaded with different values,Record_ID,736,Kept row with latest Load_Timestamp,duplicate,"['CEL-0000068', 'CEL-0000260', 'CEL-0000331', 'CEL-0000634', 'CEL-0000759']"
+train.csv,"Non-standard Date format (e.g. 01/2019, Jan-2019, 2019-01-01)",Date,9821,Parsed to YYYY-MM,format,"['12/2020', 'Feb-2022', '09/2022', 'Oct 2023', 'Jul-2019']"
+train.csv,Year typo in Date (e.g. 2062 for 2026),Date,30,Year taken from Year column / Load_Timestamp,error,"['2062-09', '2062-08', '2062-02', '2062-06', '2062-05']"
+train.csv,Year/Month disagree with Date,"Year,Month",246,Trusted Date (business rule 1); Year/Month rebuilt,error,[]
+train.csv,"SKU_ID formatting (case, spaces, _ separator, missing zero-padding)",SKU_ID,3683,Normalised to AAA-NNN,format,"['BSS_001', 'bss-001', ' BSS-001', 'BSS001', ' BSS-002']"
+train.csv,"Region label variants (EU, APAC, LATAM, case, trailing spaces)",Region,6117,Mapped to 6 canonical regions,format,"['north america', 'NA', 'North America ', 'APAC', 'india']"
+train.csv,Sales_Channel label variants,Sales_Channel,3683,Mapped to 4 canonical channels,format,"['DIRECT OEM', 'aftermarket', 'After-market', 'AfterMarket', 'direct oem']"
+train.csv,"Customer_Name variants (case, double spaces, 'Inc.', typos)",Customer_Name,2455,Fuzzy-matched to 12 canonical customers,format,"['Solaris Automotive Inc.', 'Helios Auo Parts', 'Crestline Manufacturing Inc.', 'Solaris Autootive', 'Atlas Mideast Components Inc.']"
+train.csv,Missing Product_Family,Product_Family,1228,Filled from sku_master,missing,[]
+train.csv,Missing SKU_Description,SKU_Description,982,Filled from sku_master,missing,[]
+train.csv,Units_Sold written as '-' (no order),Units_Sold,217,Set to 0,format,[]
+train.csv,Units_Sold with thousands separator,Units_Sold,44,Parsed,format,[]
+train.csv,Negative Units_Sold (sign error - stockout file shows positive shipments),Units_Sold,491,Absolute value,error,[]
+train.csv,Unit price in cents (x100),Unit_Price_USD,614,Replaced by SKU list price for the year (x1.06 surcharge Jul-Dec 2022),error,"['BSS-002 15222.0', 'BSS-002 15222.0', 'BSS-003 22152.0', 'BSS-004 37258.0', 'BSS-005 43995.0']"
+train.csv,Unit price x10 (India rows),Unit_Price_USD,385,Replaced by SKU list price for the year (x1.06 surcharge Jul-Dec 2022),error,"['BSS-007 1334.8', 'BSS-007 1334.8', 'BSS-007 1334.8', 'BSS-007 1334.8', 'BSS-007 1334.8']"
+train.csv,"Unit price in EUR, not USD (Europe rows, x0.89)",Unit_Price_USD,498,Replaced by SKU list price for the year (x1.06 surcharge Jul-Dec 2022),error,"['BSS-001 584.51', 'BSS-001 584.51', 'BSS-001 584.51', 'BSS-004 354.58', 'BSS-004 354.58']"
+train.csv,Unit price 0 although units shipped,Unit_Price_USD,295,Replaced by SKU list price for the year (x1.06 surcharge Jul-Dec 2022),error,"['BSS-001 0.0', 'BSS-006 0.0', 'BSS-007 0.0', 'BSS-007 0.0', 'BSS-010 0.0']"
+train.csv,Units_Sold missing - recovered from Revenue / price,Units_Sold,2545,Units = Revenue / list price,missing,[]
+train.csv,Units_Sold blank but price 0 and revenue 0/blank (no-order signature),Units_Sold,450,Set to 0 (same pattern as explicit zero rows),missing,[]
+train.csv,Units_Sold missing and not recoverable,Units_Sold,332,"Left missing (treated as missing row, not zero)",missing,[]
+train.csv,"Units_Sold scale error (x10 / x100, revenue confirms true units)",Units_Sold,368,Units = Revenue / list price,error,"['BSS-002 2700->27', 'BSS-003 2,440->244', 'BSS-003 1450->145', 'BSS-004 15,100->151', 'BSS-004 730->73']"
+train.csv,Revenue_USD does not reconcile with units x price,Revenue_USD,1366,Revenue recomputed = units x list price,error,[]
+train.csv,Revenue_USD missing,Revenue_USD,48,Recomputed,missing,[]
+train.csv,"Missing Region - inferred from SKU, customer and the one empty slot that month",Region,736,Region filled,missing,[]
+train.csv,Missing Region - ambiguous,Region,1,Dropped,missing,[]
+sku_master.csv,Business_Unit contradicts family (and transactions),Business_Unit,1,Set BU from family mapping,master_conflict,['PMP-004']
+sku_master.csv,Sales recorded before master Launch_Date,Launch_Date,1,Launch_Date set to first sale month (transactions are evidence of earlier launch),master_conflict,['BSS-018 master 2025-06 vs first sale 2025-02']
+macro_indicators.csv,Auto_Production_YoY_Pct stored as a fraction instead of percent,Auto_Production_YoY_Pct,12,Multiplied by 100,unit,"['2019-01', '2019-02', '2019-03', '2019-04', '2019-05']"
+macro_indicators.csv,PMI decimal shift (e.g. 4.79 for 47.9),ISM_Manufacturing_PMI,1,x10,unit,['2023-05']
+macro_indicators.csv,Duplicate month with conflicting values,Date,2,Averaged the two rows,duplicate,['2022-06']
+macro_indicators.csv,Missing indicator values,"Vehicle_Inventory_Days,New_Vehicle_Orders_Index,Industrial_Util_Rate_Pct,Fuel_Price_Index,EV_Adoption_Index",5,Linear interpolation in time,missing,"['2019-07:Vehicle_Inventory_Days', '2020-09:Fuel_Price_Index', '2021-02:Industrial_Util_Rate_Pct', '2023-08:New_Vehicle_Orders_Index', '2024-11:EV_Adoption_Index']"
+inventory_stockouts.csv,Fill_Rate_Pct differs from Shipped/(Requested+Carried_In) by >0.5pt,Fill_Rate_Pct,4681,Kept reported value (looks like the planned allocation %); added Fill_Rate_Calc_Pct,warning,[]
+inventory_stockouts.csv,Stockout row with zero requested units,Requested_Units,825,Kept (no demand to correct),warning,[]

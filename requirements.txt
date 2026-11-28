@@ -1,0 +1,8 @@
+# Tested with Python 3.11.15 on macOS. Exact versions used to produce outputs/submission.csv.
+pandas==3.1.1
+numpy==2.4.6
+lightgbm==4.7.0
+streamlit==1.67.0
+plotly==7.2.0
+pyarrow==26.0.1
+pytest==9.2.0

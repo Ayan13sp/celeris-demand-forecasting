@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# Organiser-provided files: not redistributed. Copy the hackathon data into student_data/ to re-run the pipeline.
+student_data/
+Problem_Statement*.pdf

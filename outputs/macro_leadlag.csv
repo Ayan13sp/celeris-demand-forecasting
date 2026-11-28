@@ -1,0 +1,729 @@
+family,indicator,lag,corr,n
+Brake & Safety Systems,ISM_Manufacturing_PMI,0,0.2838788880515331,63
+Brake & Safety Systems,ISM_Manufacturing_PMI,1,0.2830539020118348,63
+Brake & Safety Systems,ISM_Manufacturing_PMI,2,0.2528320393029088,63
+Brake & Safety Systems,ISM_Manufacturing_PMI,3,0.22098075546177087,63
+Brake & Safety Systems,ISM_Manufacturing_PMI,4,0.19802237518139731,63
+Brake & Safety Systems,ISM_Manufacturing_PMI,5,0.1377177904274923,63
+Brake & Safety Systems,ISM_Manufacturing_PMI,6,0.0726362736791134,63
+Brake & Safety Systems,ISM_Manufacturing_PMI,7,-0.09925891547782464,63
+Brake & Safety Systems,ISM_Manufacturing_PMI,8,-0.28567756600477495,63
+Brake & Safety Systems,ISM_Manufacturing_PMI,9,-0.30953565188139426,63
+Brake & Safety Systems,ISM_Manufacturing_PMI,10,-0.2719914689213658,63
+Brake & Safety Systems,ISM_Manufacturing_PMI,11,-0.22863165214242265,63
+Brake & Safety Systems,ISM_Manufacturing_PMI,12,-0.3347684428404724,63
+Brake & Safety Systems,Auto_Production_YoY_Pct,0,0.3655854454542288,63
+Brake & Safety Systems,Auto_Production_YoY_Pct,1,0.4935646708363442,63
+Brake & Safety Systems,Auto_Production_YoY_Pct,2,0.5063018283548213,63
+Brake & Safety Systems,Auto_Production_YoY_Pct,3,0.364227760833362,63
+Brake & Safety Systems,Auto_Production_YoY_Pct,4,0.20836095491881998,63
+Brake & Safety Systems,Auto_Production_YoY_Pct,5,0.08402298933508955,63
+Brake & Safety Systems,Auto_Production_YoY_Pct,6,0.04002920159859104,63
+Brake & Safety Systems,Auto_Production_YoY_Pct,7,-0.04354860497434496,63
+Brake & Safety Systems,Auto_Production_YoY_Pct,8,-0.09793031113317242,63
+Brake & Safety Systems,Auto_Production_YoY_Pct,9,-0.11151124109385117,63
+Brake & Safety Systems,Auto_Production_YoY_Pct,10,-0.11621725322335301,63
+Brake & Safety Systems,Auto_Production_YoY_Pct,11,-0.20771143526404154,63
+Brake & Safety Systems,Auto_Production_YoY_Pct,12,-0.3749269091987907,63
+Brake & Safety Systems,Vehicle_Inventory_Days,0,-0.03483250064521688,63
+Brake & Safety Systems,Vehicle_Inventory_Days,1,-0.0625732290355162,63
+Brake & Safety Systems,Vehicle_Inventory_Days,2,-0.0044070110337556066,63
+Brake & Safety Systems,Vehicle_Inventory_Days,3,0.0526072609454103,63
+Brake & Safety Systems,Vehicle_Inventory_Days,4,0.10970432568706152,63
+Brake & Safety Systems,Vehicle_Inventory_Days,5,0.14552781025384207,63
+Brake & Safety Systems,Vehicle_Inventory_Days,6,0.056819261503573505,63
+Brake & Safety Systems,Vehicle_Inventory_Days,7,-0.030127719647792373,63
+Brake & Safety Systems,Vehicle_Inventory_Days,8,-0.0033603592523035112,63
+Brake & Safety Systems,Vehicle_Inventory_Days,9,0.16647793367316824,63
+Brake & Safety Systems,Vehicle_Inventory_Days,10,0.35456362966597055,63
+Brake & Safety Systems,Vehicle_Inventory_Days,11,0.4050389265118534,63
+Brake & Safety Systems,Vehicle_Inventory_Days,12,0.3557777580821164,63
+Brake & Safety Systems,Raw_Material_Cost_Index,0,-0.2659855317623897,63
+Brake & Safety Systems,Raw_Material_Cost_Index,1,-0.36812800524882494,63
+Brake & Safety Systems,Raw_Material_Cost_Index,2,-0.3474940882794364,63
+Brake & Safety Systems,Raw_Material_Cost_Index,3,-0.318707725807309,63
+Brake & Safety Systems,Raw_Material_Cost_Index,4,-0.22811414897101143,63
+Brake & Safety Systems,Raw_Material_Cost_Index,5,-0.22183007742906724,63
+Brake & Safety Systems,Raw_Material_Cost_Index,6,-0.2070798287406956,63
+Brake & Safety Systems,Raw_Material_Cost_Index,7,-0.2683715683872152,63
+Brake & Safety Systems,Raw_Material_Cost_Index,8,-0.2012095002777803,63
+Brake & Safety Systems,Raw_Material_Cost_Index,9,-0.1554319200466611,63
+Brake & Safety Systems,Raw_Material_Cost_Index,10,-0.08735423807566041,63
+Brake & Safety Systems,Raw_Material_Cost_Index,11,-0.1254444322998423,63
+Brake & Safety Systems,Raw_Material_Cost_Index,12,-0.16083505109071267,63
+Brake & Safety Systems,New_Vehicle_Orders_Index,0,-0.08816657224122297,63
+Brake & Safety Systems,New_Vehicle_Orders_Index,1,0.06602961622815341,63
+Brake & Safety Systems,New_Vehicle_Orders_Index,2,0.18380919861839906,63
+Brake & Safety Systems,New_Vehicle_Orders_Index,3,0.26686936079671336,63
+Brake & Safety Systems,New_Vehicle_Orders_Index,4,0.23920346513838303,63
+Brake & Safety Systems,New_Vehicle_Orders_Index,5,0.22071123950138735,63
+Brake & Safety Systems,New_Vehicle_Orders_Index,6,0.19014094044347365,63
+Brake & Safety Systems,New_Vehicle_Orders_Index,7,0.007971006226038841,63
+Brake & Safety Systems,New_Vehicle_Orders_Index,8,-0.231636627369343,63
+Brake & Safety Systems,New_Vehicle_Orders_Index,9,-0.3426527081834558,63
+Brake & Safety Systems,New_Vehicle_Orders_Index,10,-0.3477926028929595,63
+Brake & Safety Systems,New_Vehicle_Orders_Index,11,-0.3266500398113944,63
+Brake & Safety Systems,New_Vehicle_Orders_Index,12,-0.37722445606239763,63
+Brake & Safety Systems,Industrial_Util_Rate_Pct,0,0.08908270919294023,63
+Brake & Safety Systems,Industrial_Util_Rate_Pct,1,0.082632194611558,63
+Brake & Safety Systems,Industrial_Util_Rate_Pct,2,0.13492571708812026,63
+Brake & Safety Systems,Industrial_Util_Rate_Pct,3,0.1945613557948076,63
+Brake & Safety Systems,Industrial_Util_Rate_Pct,4,0.23229239258786513,63
+Brake & Safety Systems,Industrial_Util_Rate_Pct,5,0.23125817822610678,63
+Brake & Safety Systems,Industrial_Util_Rate_Pct,6,0.19986638476240856,63
+Brake & Safety Systems,Industrial_Util_Rate_Pct,7,-0.18427514051553998,63
+Brake & Safety Systems,Industrial_Util_Rate_Pct,8,-0.30557576886874926,63
+Brake & Safety Systems,Industrial_Util_Rate_Pct,9,-0.3560644050043985,63
+Brake & Safety Systems,Industrial_Util_Rate_Pct,10,-0.23427955171514286,63
+Brake & Safety Systems,Industrial_Util_Rate_Pct,11,-0.23752058506946686,63
+Brake & Safety Systems,Industrial_Util_Rate_Pct,12,-0.274051263981758,63
+Brake & Safety Systems,Fuel_Price_Index,0,-0.335239628928,63
+Brake & Safety Systems,Fuel_Price_Index,1,-0.42074873933319173,63
+Brake & Safety Systems,Fuel_Price_Index,2,-0.43205930208423315,63
+Brake & Safety Systems,Fuel_Price_Index,3,-0.3371911783240997,63
+Brake & Safety Systems,Fuel_Price_Index,4,-0.19207378975174338,63
+Brake & Safety Systems,Fuel_Price_Index,5,-0.04065903821776475,63
+Brake & Safety Systems,Fuel_Price_Index,6,0.0673919482543047,63
+Brake & Safety Systems,Fuel_Price_Index,7,0.05610720737071469,63
+Brake & Safety Systems,Fuel_Price_Index,8,-0.0413325469779664,63
+Brake & Safety Systems,Fuel_Price_Index,9,-0.1425462641178123,63
+Brake & Safety Systems,Fuel_Price_Index,10,-0.16576919357200937,63
+Brake & Safety Systems,Fuel_Price_Index,11,-0.09853010541200913,63
+Brake & Safety Systems,Fuel_Price_Index,12,-0.04873405197223713,63
+Brake & Safety Systems,EV_Adoption_Index,0,0.01205745099202151,63
+Brake & Safety Systems,EV_Adoption_Index,1,0.047186743617308964,63
+Brake & Safety Systems,EV_Adoption_Index,2,0.06555274980014358,63
+Brake & Safety Systems,EV_Adoption_Index,3,0.023223704914505268,63
+Brake & Safety Systems,EV_Adoption_Index,4,-0.022442335290736984,63
+Brake & Safety Systems,EV_Adoption_Index,5,-0.05801701299085901,63
+Brake & Safety Systems,EV_Adoption_Index,6,-0.0847271109641126,63
+Brake & Safety Systems,EV_Adoption_Index,7,-0.12190969529374768,63
+Brake & Safety Systems,EV_Adoption_Index,8,-0.16605770965165703,63
+Brake & Safety Systems,EV_Adoption_Index,9,-0.20257721596068218,63
+Brake & Safety Systems,EV_Adoption_Index,10,-0.2075732660197744,63
+Brake & Safety Systems,EV_Adoption_Index,11,-0.23806873494678868,63
+Brake & Safety Systems,EV_Adoption_Index,12,-0.2588485808440409,63
+Chassis & Structural,ISM_Manufacturing_PMI,0,0.40271002698485125,63
+Chassis & Structural,ISM_Manufacturing_PMI,1,0.4119215755809717,63
+Chassis & Structural,ISM_Manufacturing_PMI,2,0.36923847103149976,63
+Chassis & Structural,ISM_Manufacturing_PMI,3,0.33603485264615307,63
+Chassis & Structural,ISM_Manufacturing_PMI,4,0.3320484808470678,63
+Chassis & Structural,ISM_Manufacturing_PMI,5,0.29872929123845027,63
+Chassis & Structural,ISM_Manufacturing_PMI,6,0.22913554999158148,63
+Chassis & Structural,ISM_Manufacturing_PMI,7,0.025562529030135183,63
+Chassis & Structural,ISM_Manufacturing_PMI,8,-0.24614558480871923,63
+Chassis & Structural,ISM_Manufacturing_PMI,9,-0.32916848716501934,63
+Chassis & Structural,ISM_Manufacturing_PMI,10,-0.34908986090352945,63
+Chassis & Structural,ISM_Manufacturing_PMI,11,-0.3336981635125929,63
+Chassis & Structural,ISM_Manufacturing_PMI,12,-0.4688032684474506,63
+Chassis & Structural,Auto_Production_YoY_Pct,0,0.4171937063263309,63
+Chassis & Structural,Auto_Production_YoY_Pct,1,0.5723034100177896,63
+Chassis & Structural,Auto_Production_YoY_Pct,2,0.6227273543628916,63
+Chassis & Structural,Auto_Production_YoY_Pct,3,0.517592159516281,63
+Chassis & Structural,Auto_Production_YoY_Pct,4,0.3703491346129758,63
+Chassis & Structural,Auto_Production_YoY_Pct,5,0.21730580932892388,63
+Chassis & Structural,Auto_Production_YoY_Pct,6,0.13577381238495645,63
+Chassis & Structural,Auto_Production_YoY_Pct,7,-0.009618801232797259,63
+Chassis & Structural,Auto_Production_YoY_Pct,8,-0.12350291139981692,63
+Chassis & Structural,Auto_Production_YoY_Pct,9,-0.18077974075036954,63
+Chassis & Structural,Auto_Production_YoY_Pct,10,-0.1959466234875295,63
+Chassis & Structural,Auto_Production_YoY_Pct,11,-0.2901698114290084,63
+Chassis & Structural,Auto_Production_YoY_Pct,12,-0.4409382407506661,63
+Chassis & Structural,Vehicle_Inventory_Days,0,0.23523382088996397,63
+Chassis & Structural,Vehicle_Inventory_Days,1,0.24546482833007713,63
+Chassis & Structural,Vehicle_Inventory_Days,2,0.2959580136978735,63
+Chassis & Structural,Vehicle_Inventory_Days,3,0.2478282677988454,63
+Chassis & Structural,Vehicle_Inventory_Days,4,0.21586413922517333,63
+Chassis & Structural,Vehicle_Inventory_Days,5,0.17123412900188117,63
+Chassis & Structural,Vehicle_Inventory_Days,6,-0.0003012407460633819,63
+Chassis & Structural,Vehicle_Inventory_Days,7,-0.18085964698561277,63
+Chassis & Structural,Vehicle_Inventory_Days,8,-0.20766405102016444,63
+Chassis & Structural,Vehicle_Inventory_Days,9,-0.060864737150702314,63
+Chassis & Structural,Vehicle_Inventory_Days,10,0.1725906223934302,63
+Chassis & Structural,Vehicle_Inventory_Days,11,0.27890745603335965,63
+Chassis & Structural,Vehicle_Inventory_Days,12,0.3148142739565714,63
+Chassis & Structural,Raw_Material_Cost_Index,0,-0.025405797205432616,63
+Chassis & Structural,Raw_Material_Cost_Index,1,-0.17083833503244705,63
+Chassis & Structural,Raw_Material_Cost_Index,2,-0.2300593363858998,63
+Chassis & Structural,Raw_Material_Cost_Index,3,-0.28957420476950774,63
+Chassis & Structural,Raw_Material_Cost_Index,4,-0.3102347628027341,63
+Chassis & Structural,Raw_Material_Cost_Index,5,-0.3834359966348039,63
+Chassis & Structural,Raw_Material_Cost_Index,6,-0.423206727378224,63
+Chassis & Structural,Raw_Material_Cost_Index,7,-0.47487640498179184,63
+Chassis & Structural,Raw_Material_Cost_Index,8,-0.4064722147020347,63
+Chassis & Structural,Raw_Material_Cost_Index,9,-0.33399123380067147,63
+Chassis & Structural,Raw_Material_Cost_Index,10,-0.24344447066205624,63
+Chassis & Structural,Raw_Material_Cost_Index,11,-0.21132777378993944,63
+Chassis & Structural,Raw_Material_Cost_Index,12,-0.17543035187853456,63
+Chassis & Structural,New_Vehicle_Orders_Index,0,0.18749009078905746,63
+Chassis & Structural,New_Vehicle_Orders_Index,1,0.31378793011443246,63
+Chassis & Structural,New_Vehicle_Orders_Index,2,0.38176294011570533,63
+Chassis & Structural,New_Vehicle_Orders_Index,3,0.4136793865781046,63
+Chassis & Structural,New_Vehicle_Orders_Index,4,0.33098217978487815,63
+Chassis & Structural,New_Vehicle_Orders_Index,5,0.2927813941529377,63
+Chassis & Structural,New_Vehicle_Orders_Index,6,0.24748543688729444,63
+Chassis & Structural,New_Vehicle_Orders_Index,7,0.013472667097507145,63
+Chassis & Structural,New_Vehicle_Orders_Index,8,-0.31460691851713984,63
+Chassis & Structural,New_Vehicle_Orders_Index,9,-0.4651952775878159,63
+Chassis & Structural,New_Vehicle_Orders_Index,10,-0.4821413536954325,63
+Chassis & Structural,New_Vehicle_Orders_Index,11,-0.45210689119676223,63
+Chassis & Structural,New_Vehicle_Orders_Index,12,-0.5037068165186377,63
+Chassis & Structural,Industrial_Util_Rate_Pct,0,0.10029941742326015,63
+Chassis & Structural,Industrial_Util_Rate_Pct,1,0.07041082883050225,63
+Chassis & Structural,Industrial_Util_Rate_Pct,2,0.09652462938136726,63
+Chassis & Structural,Industrial_Util_Rate_Pct,3,0.125845990197319,63
+Chassis & Structural,Industrial_Util_Rate_Pct,4,0.15599441155266996,63
+Chassis & Structural,Industrial_Util_Rate_Pct,5,0.16819268414559346,63
+Chassis & Structural,Industrial_Util_Rate_Pct,6,0.16332368049536922,63
+Chassis & Structural,Industrial_Util_Rate_Pct,7,-0.27594506439457234,63
+Chassis & Structural,Industrial_Util_Rate_Pct,8,-0.41724182952271394,63
+Chassis & Structural,Industrial_Util_Rate_Pct,9,-0.4872413756697088,63
+Chassis & Structural,Industrial_Util_Rate_Pct,10,-0.35063924716147454,63
+Chassis & Structural,Industrial_Util_Rate_Pct,11,-0.3433033351780804,63
+Chassis & Structural,Industrial_Util_Rate_Pct,12,-0.3480956380153859,63
+Chassis & Structural,Fuel_Price_Index,0,-0.07409798988712536,63
+Chassis & Structural,Fuel_Price_Index,1,-0.08278734217185181,63
+Chassis & Structural,Fuel_Price_Index,2,-0.08169737362418071,63
+Chassis & Structural,Fuel_Price_Index,3,-0.060161687826372955,63
+Chassis & Structural,Fuel_Price_Index,4,-0.023209147123985564,63
+Chassis & Structural,Fuel_Price_Index,5,0.011302822799281681,63
+Chassis & Structural,Fuel_Price_Index,6,0.019181728459264108,63
+Chassis & Structural,Fuel_Price_Index,7,-0.10070593037728927,63
+Chassis & Structural,Fuel_Price_Index,8,-0.2890698105021954,63
+Chassis & Structural,Fuel_Price_Index,9,-0.44602364016797047,63
+Chassis & Structural,Fuel_Price_Index,10,-0.4615076692654859,63
+Chassis & Structural,Fuel_Price_Index,11,-0.3568843532971794,63
+Chassis & Structural,Fuel_Price_Index,12,-0.26517487940091583,63
+Chassis & Structural,EV_Adoption_Index,0,0.026639739196824445,63
+Chassis & Structural,EV_Adoption_Index,1,0.015123992227715152,63
+Chassis & Structural,EV_Adoption_Index,2,0.015007381762556901,63
+Chassis & Structural,EV_Adoption_Index,3,-0.024354401218326924,63
+Chassis & Structural,EV_Adoption_Index,4,-0.04180766547726781,63
+Chassis & Structural,EV_Adoption_Index,5,-0.04666362134289445,63
+Chassis & Structural,EV_Adoption_Index,6,-0.03214766376394211,63
+Chassis & Structural,EV_Adoption_Index,7,-0.023384229263317322,63
+Chassis & Structural,EV_Adoption_Index,8,-0.009353672650991662,63
+Chassis & Structural,EV_Adoption_Index,9,-0.020090897105472662,63
+Chassis & Structural,EV_Adoption_Index,10,-0.023704706901494895,63
+Chassis & Structural,EV_Adoption_Index,11,-0.07293089114100938,63
+Chassis & Structural,EV_Adoption_Index,12,-0.10046498616256877,63
+Electrical Assemblies,ISM_Manufacturing_PMI,0,0.6737486945028056,63
+Electrical Assemblies,ISM_Manufacturing_PMI,1,0.7028828119411348,63
+Electrical Assemblies,ISM_Manufacturing_PMI,2,0.6982592411740681,63
+Electrical Assemblies,ISM_Manufacturing_PMI,3,0.6876833798465595,63
+Electrical Assemblies,ISM_Manufacturing_PMI,4,0.7110770149977247,63
+Electrical Assemblies,ISM_Manufacturing_PMI,5,0.6887556373032423,63
+Electrical Assemblies,ISM_Manufacturing_PMI,6,0.6206790893596631,63
+Electrical Assemblies,ISM_Manufacturing_PMI,7,0.38870558082239204,63
+Electrical Assemblies,ISM_Manufacturing_PMI,8,-0.0018603978504224358,63
+Electrical Assemblies,ISM_Manufacturing_PMI,9,-0.19201034121377306,63
+Electrical Assemblies,ISM_Manufacturing_PMI,10,-0.22365306049133626,63
+Electrical Assemblies,ISM_Manufacturing_PMI,11,-0.1509250887337865,63
+Electrical Assemblies,ISM_Manufacturing_PMI,12,-0.2243303782060636,63
+Electrical Assemblies,Auto_Production_YoY_Pct,0,0.07571444101535152,63
+Electrical Assemblies,Auto_Production_YoY_Pct,1,0.1844224559979121,63
+Electrical Assemblies,Auto_Production_YoY_Pct,2,0.284748417685634,63
+Electrical Assemblies,Auto_Production_YoY_Pct,3,0.33204108496708723,63
+Electrical Assemblies,Auto_Production_YoY_Pct,4,0.38330804185079503,63
+Electrical Assemblies,Auto_Production_YoY_Pct,5,0.4147217990290895,63
+Electrical Assemblies,Auto_Production_YoY_Pct,6,0.422009965653046,63
+Electrical Assemblies,Auto_Production_YoY_Pct,7,0.2772158383037572,63
+Electrical Assemblies,Auto_Production_YoY_Pct,8,0.07200796058475478,63
+Electrical Assemblies,Auto_Production_YoY_Pct,9,-0.06135428977962511,63
+Electrical Assemblies,Auto_Production_YoY_Pct,10,-0.07938626090949882,63
+Electrical Assemblies,Auto_Production_YoY_Pct,11,-0.09448540803990314,63
+Electrical Assemblies,Auto_Production_YoY_Pct,12,-0.18240699005778074,63
+Electrical Assemblies,Vehicle_Inventory_Days,0,-0.1763725561711608,63
+Electrical Assemblies,Vehicle_Inventory_Days,1,-0.14377460087408966,63
+Electrical Assemblies,Vehicle_Inventory_Days,2,-0.060716862090925465,63
+Electrical Assemblies,Vehicle_Inventory_Days,3,-0.003984145984105681,63
+Electrical Assemblies,Vehicle_Inventory_Days,4,0.06130493999225141,63
+Electrical Assemblies,Vehicle_Inventory_Days,5,0.12340604728141284,63
+Electrical Assemblies,Vehicle_Inventory_Days,6,-0.003846799860274637,63
+Electrical Assemblies,Vehicle_Inventory_Days,7,-0.1919443729346097,63
+Electrical Assemblies,Vehicle_Inventory_Days,8,-0.2574579215092209,63
+Electrical Assemblies,Vehicle_Inventory_Days,9,-0.12524178536665365,63
+Electrical Assemblies,Vehicle_Inventory_Days,10,0.1274830995129135,63
+Electrical Assemblies,Vehicle_Inventory_Days,11,0.2469759271338613,63
+Electrical Assemblies,Vehicle_Inventory_Days,12,0.24129754126526842,63
+Electrical Assemblies,Raw_Material_Cost_Index,0,0.34025001943879446,63
+Electrical Assemblies,Raw_Material_Cost_Index,1,0.2413407966149539,63
+Electrical Assemblies,Raw_Material_Cost_Index,2,0.23510193932323858,63
+Electrical Assemblies,Raw_Material_Cost_Index,3,0.2284570650860525,63
+Electrical Assemblies,Raw_Material_Cost_Index,4,0.24328356444072136,63
+Electrical Assemblies,Raw_Material_Cost_Index,5,0.1667947670719037,63
+Electrical Assemblies,Raw_Material_Cost_Index,6,0.09846599488323873,63
+Electrical Assemblies,Raw_Material_Cost_Index,7,-0.02610098249261705,63
+Electrical Assemblies,Raw_Material_Cost_Index,8,-0.10781850633089307,63
+Electrical Assemblies,Raw_Material_Cost_Index,9,-0.22029785675106758,63
+Electrical Assemblies,Raw_Material_Cost_Index,10,-0.3005627309158152,63
+Electrical Assemblies,Raw_Material_Cost_Index,11,-0.3414760227040445,63
+Electrical Assemblies,Raw_Material_Cost_Index,12,-0.36316621536764504,63
+Electrical Assemblies,New_Vehicle_Orders_Index,0,0.5176382042103806,63
+Electrical Assemblies,New_Vehicle_Orders_Index,1,0.6714624862466099,63
+Electrical Assemblies,New_Vehicle_Orders_Index,2,0.7727316685783079,63
+Electrical Assemblies,New_Vehicle_Orders_Index,3,0.8181303583160477,63
+Electrical Assemblies,New_Vehicle_Orders_Index,4,0.7841952555731652,63
+Electrical Assemblies,New_Vehicle_Orders_Index,5,0.7462477746287359,63
+Electrical Assemblies,New_Vehicle_Orders_Index,6,0.6939956710953669,63
+Electrical Assemblies,New_Vehicle_Orders_Index,7,0.427989138671943,63
+Electrical Assemblies,New_Vehicle_Orders_Index,8,-0.04066611568061816,63
+Electrical Assemblies,New_Vehicle_Orders_Index,9,-0.339216608757063,63
+Electrical Assemblies,New_Vehicle_Orders_Index,10,-0.40184042882277143,63
+Electrical Assemblies,New_Vehicle_Orders_Index,11,-0.35325224798371,63
+Electrical Assemblies,New_Vehicle_Orders_Index,12,-0.36590830007181036,63
+Electrical Assemblies,Industrial_Util_Rate_Pct,0,0.5382567618322277,63
+Electrical Assemblies,Industrial_Util_Rate_Pct,1,0.472571280741177,63
+Electrical Assemblies,Industrial_Util_Rate_Pct,2,0.4335094286663056,63
+Electrical Assemblies,Industrial_Util_Rate_Pct,3,0.4053586500947296,63
+Electrical Assemblies,Industrial_Util_Rate_Pct,4,0.3918362039508151,63
+Electrical Assemblies,Industrial_Util_Rate_Pct,5,0.4036462526165432,63
+Electrical Assemblies,Industrial_Util_Rate_Pct,6,0.38324084512790246,63
+Electrical Assemblies,Industrial_Util_Rate_Pct,7,-0.18487474037063348,63
+Electrical Assemblies,Industrial_Util_Rate_Pct,8,-0.49758533889164325,63
+Electrical Assemblies,Industrial_Util_Rate_Pct,9,-0.6367908289781021,63
+Electrical Assemblies,Industrial_Util_Rate_Pct,10,-0.5090434624275267,63
+Electrical Assemblies,Industrial_Util_Rate_Pct,11,-0.43820230508309344,63
+Electrical Assemblies,Industrial_Util_Rate_Pct,12,-0.4372851236627882,63
+Electrical Assemblies,Fuel_Price_Index,0,-0.13792833563956614,63
+Electrical Assemblies,Fuel_Price_Index,1,-0.1488822157211814,63
+Electrical Assemblies,Fuel_Price_Index,2,-0.15549342448841028,63
+Electrical Assemblies,Fuel_Price_Index,3,-0.09967759256107653,63
+Electrical Assemblies,Fuel_Price_Index,4,-0.014944932264806558,63
+Electrical Assemblies,Fuel_Price_Index,5,0.09233803261461726,63
+Electrical Assemblies,Fuel_Price_Index,6,0.16671991711107495,63
+Electrical Assemblies,Fuel_Price_Index,7,0.11163923907373162,63
+Electrical Assemblies,Fuel_Price_Index,8,-0.04808977977858642,63
+Electrical Assemblies,Fuel_Price_Index,9,-0.2636746853839168,63
+Electrical Assemblies,Fuel_Price_Index,10,-0.39799036422179596,63
+Electrical Assemblies,Fuel_Price_Index,11,-0.40744542040363463,63
+Electrical Assemblies,Fuel_Price_Index,12,-0.40153802211202955,63
+Electrical Assemblies,EV_Adoption_Index,0,0.15965127292603118,63
+Electrical Assemblies,EV_Adoption_Index,1,0.11421695295904939,63
+Electrical Assemblies,EV_Adoption_Index,2,0.06795065510685515,63
+Electrical Assemblies,EV_Adoption_Index,3,-0.00010086075448858114,63
+Electrical Assemblies,EV_Adoption_Index,4,-0.06633488685660117,63
+Electrical Assemblies,EV_Adoption_Index,5,-0.11665419947297513,63
+Electrical Assemblies,EV_Adoption_Index,6,-0.1575233845929792,63
+Electrical Assemblies,EV_Adoption_Index,7,-0.18831627381248367,63
+Electrical Assemblies,EV_Adoption_Index,8,-0.20806417749078096,63
+Electrical Assemblies,EV_Adoption_Index,9,-0.21278410041130444,63
+Electrical Assemblies,EV_Adoption_Index,10,-0.18646220608930927,63
+Electrical Assemblies,EV_Adoption_Index,11,-0.21101714397098462,63
+Electrical Assemblies,EV_Adoption_Index,12,-0.21972631910852666,63
+Hydraulic Systems,ISM_Manufacturing_PMI,0,0.6575987507001836,63
+Hydraulic Systems,ISM_Manufacturing_PMI,1,0.7247463245042427,63
+Hydraulic Systems,ISM_Manufacturing_PMI,2,0.722577752868461,63
+Hydraulic Systems,ISM_Manufacturing_PMI,3,0.7184857166986666,63
+Hydraulic Systems,ISM_Manufacturing_PMI,4,0.7042560301056561,63
+Hydraulic Systems,ISM_Manufacturing_PMI,5,0.6724590746244379,63
+Hydraulic Systems,ISM_Manufacturing_PMI,6,0.6005683194452525,63
+Hydraulic Systems,ISM_Manufacturing_PMI,7,0.41181011154169667,63
+Hydraulic Systems,ISM_Manufacturing_PMI,8,0.0758076364805459,63
+Hydraulic Systems,ISM_Manufacturing_PMI,9,-0.0818990238739938,63
+Hydraulic Systems,ISM_Manufacturing_PMI,10,-0.12775958580220168,63
+Hydraulic Systems,ISM_Manufacturing_PMI,11,-0.07435255905490924,63
+Hydraulic Systems,ISM_Manufacturing_PMI,12,-0.13187863745645076,63
+Hydraulic Systems,Auto_Production_YoY_Pct,0,0.0010229105918793514,63
+Hydraulic Systems,Auto_Production_YoY_Pct,1,-0.01786787357376525,63
+Hydraulic Systems,Auto_Production_YoY_Pct,2,0.004823062156337107,63
+Hydraulic Systems,Auto_Production_YoY_Pct,3,0.0609137039923858,63
+Hydraulic Systems,Auto_Production_YoY_Pct,4,0.17936042193115792,63
+Hydraulic Systems,Auto_Production_YoY_Pct,5,0.2573482265487921,63
+Hydraulic Systems,Auto_Production_YoY_Pct,6,0.2895700908524374,63
+Hydraulic Systems,Auto_Production_YoY_Pct,7,0.20112319808021029,63
+Hydraulic Systems,Auto_Production_YoY_Pct,8,0.1053154237890151,63
+Hydraulic Systems,Auto_Production_YoY_Pct,9,0.06699252374685548,63
+Hydraulic Systems,Auto_Production_YoY_Pct,10,0.08277906292248265,63
+Hydraulic Systems,Auto_Production_YoY_Pct,11,0.04837556646163694,63
+Hydraulic Systems,Auto_Production_YoY_Pct,12,-0.057061777864245114,63
+Hydraulic Systems,Vehicle_Inventory_Days,0,-0.22021686843981714,63
+Hydraulic Systems,Vehicle_Inventory_Days,1,-0.19909059360417486,63
+Hydraulic Systems,Vehicle_Inventory_Days,2,-0.12521910499097044,63
+Hydraulic Systems,Vehicle_Inventory_Days,3,-0.08695693792513756,63
+Hydraulic Systems,Vehicle_Inventory_Days,4,-0.011225949952281834,63
+Hydraulic Systems,Vehicle_Inventory_Days,5,0.08471101750195666,63
+Hydraulic Systems,Vehicle_Inventory_Days,6,0.042691521856970976,63
+Hydraulic Systems,Vehicle_Inventory_Days,7,-0.07454587723003235,63
+Hydraulic Systems,Vehicle_Inventory_Days,8,-0.09961505649946936,63
+Hydraulic Systems,Vehicle_Inventory_Days,9,0.02710977905077163,63
+Hydraulic Systems,Vehicle_Inventory_Days,10,0.2401828451346188,63
+Hydraulic Systems,Vehicle_Inventory_Days,11,0.32339525017571896,63
+Hydraulic Systems,Vehicle_Inventory_Days,12,0.2958040328843779,63
+Hydraulic Systems,Raw_Material_Cost_Index,0,0.21683103729858072,63
+Hydraulic Systems,Raw_Material_Cost_Index,1,0.14991562660242197,63
+Hydraulic Systems,Raw_Material_Cost_Index,2,0.21174194856393097,63
+Hydraulic Systems,Raw_Material_Cost_Index,3,0.30158753096943086,63
+Hydraulic Systems,Raw_Material_Cost_Index,4,0.3903672449318629,63
+Hydraulic Systems,Raw_Material_Cost_Index,5,0.3673918308947557,63
+Hydraulic Systems,Raw_Material_Cost_Index,6,0.29428067469002966,63
+Hydraulic Systems,Raw_Material_Cost_Index,7,0.1610631844419563,63
+Hydraulic Systems,Raw_Material_Cost_Index,8,0.04577319795236259,63
+Hydraulic Systems,Raw_Material_Cost_Index,9,-0.09232023474526128,63
+Hydraulic Systems,Raw_Material_Cost_Index,10,-0.20185096554598436,63
+Hydraulic Systems,Raw_Material_Cost_Index,11,-0.2780868066042719,63
+Hydraulic Systems,Raw_Material_Cost_Index,12,-0.332549090335662,63
+Hydraulic Systems,New_Vehicle_Orders_Index,0,0.4811004503797054,63
+Hydraulic Systems,New_Vehicle_Orders_Index,1,0.6413623474247226,63
+Hydraulic Systems,New_Vehicle_Orders_Index,2,0.7125725032247043,63
+Hydraulic Systems,New_Vehicle_Orders_Index,3,0.7421341042743351,63
+Hydraulic Systems,New_Vehicle_Orders_Index,4,0.7215741336082838,63
+Hydraulic Systems,New_Vehicle_Orders_Index,5,0.7087327341714182,63
+Hydraulic Systems,New_Vehicle_Orders_Index,6,0.6525124585154272,63
+Hydraulic Systems,New_Vehicle_Orders_Index,7,0.40711074085191706,63
+Hydraulic Systems,New_Vehicle_Orders_Index,8,-1.933671460413139e-05,63
+Hydraulic Systems,New_Vehicle_Orders_Index,9,-0.23392520275499573,63
+Hydraulic Systems,New_Vehicle_Orders_Index,10,-0.26088874234279896,63
+Hydraulic Systems,New_Vehicle_Orders_Index,11,-0.19186810778839047,63
+Hydraulic Systems,New_Vehicle_Orders_Index,12,-0.19150552357736056,63
+Hydraulic Systems,Industrial_Util_Rate_Pct,0,0.6249442728807381,63
+Hydraulic Systems,Industrial_Util_Rate_Pct,1,0.5761992579069755,63
+Hydraulic Systems,Industrial_Util_Rate_Pct,2,0.5549185799928212,63
+Hydraulic Systems,Industrial_Util_Rate_Pct,3,0.5285790393695267,63
+Hydraulic Systems,Industrial_Util_Rate_Pct,4,0.4942073299466348,63
+Hydraulic Systems,Industrial_Util_Rate_Pct,5,0.4628441307774527,63
+Hydraulic Systems,Industrial_Util_Rate_Pct,6,0.39122411258913703,63
+Hydraulic Systems,Industrial_Util_Rate_Pct,7,-0.13524861903833788,63
+Hydraulic Systems,Industrial_Util_Rate_Pct,8,-0.3977402996354153,63
+Hydraulic Systems,Industrial_Util_Rate_Pct,9,-0.5223779789453076,63
+Hydraulic Systems,Industrial_Util_Rate_Pct,10,-0.4066925084647299,63
+Hydraulic Systems,Industrial_Util_Rate_Pct,11,-0.35089340226077115,63
+Hydraulic Systems,Industrial_Util_Rate_Pct,12,-0.3284088446120826,63
+Hydraulic Systems,Fuel_Price_Index,0,-0.12033745413384553,63
+Hydraulic Systems,Fuel_Price_Index,1,-0.17564696129905,63
+Hydraulic Systems,Fuel_Price_Index,2,-0.21872493907729793,63
+Hydraulic Systems,Fuel_Price_Index,3,-0.18770917057523673,63
+Hydraulic Systems,Fuel_Price_Index,4,-0.09507232553330934,63
+Hydraulic Systems,Fuel_Price_Index,5,0.029275287647725565,63
+Hydraulic Systems,Fuel_Price_Index,6,0.13219671291605345,63
+Hydraulic Systems,Fuel_Price_Index,7,0.10986037134915334,63
+Hydraulic Systems,Fuel_Price_Index,8,0.011599874993329486,63
+Hydraulic Systems,Fuel_Price_Index,9,-0.14861028051597963,63
+Hydraulic Systems,Fuel_Price_Index,10,-0.251691172790616,63
+Hydraulic Systems,Fuel_Price_Index,11,-0.2676630726786942,63
+Hydraulic Systems,Fuel_Price_Index,12,-0.2819184559782291,63
+Hydraulic Systems,EV_Adoption_Index,0,0.29878293610108414,63
+Hydraulic Systems,EV_Adoption_Index,1,0.2399715646056768,63
+Hydraulic Systems,EV_Adoption_Index,2,0.18894853145980475,63
+Hydraulic Systems,EV_Adoption_Index,3,0.11215177058503367,63
+Hydraulic Systems,EV_Adoption_Index,4,0.0651122571923917,63
+Hydraulic Systems,EV_Adoption_Index,5,0.010151357447894284,63
+Hydraulic Systems,EV_Adoption_Index,6,-0.03866751756302322,63
+Hydraulic Systems,EV_Adoption_Index,7,-0.1092354361642448,63
+Hydraulic Systems,EV_Adoption_Index,8,-0.15686144084025522,63
+Hydraulic Systems,EV_Adoption_Index,9,-0.2022586614442294,63
+Hydraulic Systems,EV_Adoption_Index,10,-0.18860458046906675,63
+Hydraulic Systems,EV_Adoption_Index,11,-0.2059381709981939,63
+Hydraulic Systems,EV_Adoption_Index,12,-0.18947856734255403,63
+Powertrain Components,ISM_Manufacturing_PMI,0,0.5061636132272324,63
+Powertrain Components,ISM_Manufacturing_PMI,1,0.5055081604104684,63
+Powertrain Components,ISM_Manufacturing_PMI,2,0.4745193045917026,63
+Powertrain Components,ISM_Manufacturing_PMI,3,0.4663104983383711,63
+Powertrain Components,ISM_Manufacturing_PMI,4,0.53403291921084,63
+Powertrain Components,ISM_Manufacturing_PMI,5,0.556692844313735,63
+Powertrain Components,ISM_Manufacturing_PMI,6,0.5327029189696635,63
+Powertrain Components,ISM_Manufacturing_PMI,7,0.3269351166422655,63
+Powertrain Components,ISM_Manufacturing_PMI,8,-0.03737257125755877,63
+Powertrain Components,ISM_Manufacturing_PMI,9,-0.2347243945740476,63
+Powertrain Components,ISM_Manufacturing_PMI,10,-0.2762238667154585,63
+Powertrain Components,ISM_Manufacturing_PMI,11,-0.19192022801183228,63
+Powertrain Components,ISM_Manufacturing_PMI,12,-0.21855192073852103,63
+Powertrain Components,Auto_Production_YoY_Pct,0,0.1349304343672602,63
+Powertrain Components,Auto_Production_YoY_Pct,1,0.2974191687826832,63
+Powertrain Components,Auto_Production_YoY_Pct,2,0.4889846734960894,63
+Powertrain Components,Auto_Production_YoY_Pct,3,0.5845488474691668,63
+Powertrain Components,Auto_Production_YoY_Pct,4,0.5803607631124443,63
+Powertrain Components,Auto_Production_YoY_Pct,5,0.4700146109401278,63
+Powertrain Components,Auto_Production_YoY_Pct,6,0.36556962553396255,63
+Powertrain Components,Auto_Production_YoY_Pct,7,0.1818694771905625,63
+Powertrain Components,Auto_Production_YoY_Pct,8,-0.020563512778718474,63
+Powertrain Components,Auto_Production_YoY_Pct,9,-0.17895679549129107,63
+Powertrain Components,Auto_Production_YoY_Pct,10,-0.24583958143932483,63
+Powertrain Components,Auto_Production_YoY_Pct,11,-0.2825387066559966,63
+Powertrain Components,Auto_Production_YoY_Pct,12,-0.3221481806168491,63
+Powertrain Components,Vehicle_Inventory_Days,0,-0.007239850332568164,63
+Powertrain Components,Vehicle_Inventory_Days,1,0.022204273110624336,63
+Powertrain Components,Vehicle_Inventory_Days,2,0.07339015050432267,63
+Powertrain Components,Vehicle_Inventory_Days,3,0.06886139178568633,63
+Powertrain Components,Vehicle_Inventory_Days,4,0.08732747794481059,63
+Powertrain Components,Vehicle_Inventory_Days,5,0.10385490071237417,63
+Powertrain Components,Vehicle_Inventory_Days,6,-0.057105651497058464,63
+Powertrain Components,Vehicle_Inventory_Days,7,-0.2823470715112626,63
+Powertrain Components,Vehicle_Inventory_Days,8,-0.38727649237787315,63
+Powertrain Components,Vehicle_Inventory_Days,9,-0.2990153072044583,63
+Powertrain Components,Vehicle_Inventory_Days,10,-0.044351384539185065,63
+Powertrain Components,Vehicle_Inventory_Days,11,0.09893128450129178,63
+Powertrain Components,Vehicle_Inventory_Days,12,0.13776887770161844,63
+Powertrain Components,Raw_Material_Cost_Index,0,0.22207944418139633,63
+Powertrain Components,Raw_Material_Cost_Index,1,0.1363698153499036,63
+Powertrain Components,Raw_Material_Cost_Index,2,0.13341139249822637,63
+Powertrain Components,Raw_Material_Cost_Index,3,0.09464405460765324,63
+Powertrain Components,Raw_Material_Cost_Index,4,0.059755192528484075,63
+Powertrain Components,Raw_Material_Cost_Index,5,-0.04231184635879396,63
+Powertrain Components,Raw_Material_Cost_Index,6,-0.10224632767257298,63
+Powertrain Components,Raw_Material_Cost_Index,7,-0.20684770451022694,63
+Powertrain Components,Raw_Material_Cost_Index,8,-0.22328250161298413,63
+Powertrain Components,Raw_Material_Cost_Index,9,-0.24216597315054553,63
+Powertrain Components,Raw_Material_Cost_Index,10,-0.20706791986562736,63
+Powertrain Components,Raw_Material_Cost_Index,11,-0.18152161358721103,63
+Powertrain Components,Raw_Material_Cost_Index,12,-0.15588502797882123,63
+Powertrain Components,New_Vehicle_Orders_Index,0,0.3558970021318201,63
+Powertrain Components,New_Vehicle_Orders_Index,1,0.4773312999202491,63
+Powertrain Components,New_Vehicle_Orders_Index,2,0.574195213070935,63
+Powertrain Components,New_Vehicle_Orders_Index,3,0.6695585140529474,63
+Powertrain Components,New_Vehicle_Orders_Index,4,0.6787741914834343,63
+Powertrain Components,New_Vehicle_Orders_Index,5,0.6663319689507313,63
+Powertrain Components,New_Vehicle_Orders_Index,6,0.604298943962144,63
+Powertrain Components,New_Vehicle_Orders_Index,7,0.33907087280345943,63
+Powertrain Components,New_Vehicle_Orders_Index,8,-0.09952518233952658,63
+Powertrain Components,New_Vehicle_Orders_Index,9,-0.38001510869570315,63
+Powertrain Components,New_Vehicle_Orders_Index,10,-0.4600284326316472,63
+Powertrain Components,New_Vehicle_Orders_Index,11,-0.4275330273294087,63
+Powertrain Components,New_Vehicle_Orders_Index,12,-0.4233123285707722,63
+Powertrain Components,Industrial_Util_Rate_Pct,0,0.3673075523534197,63
+Powertrain Components,Industrial_Util_Rate_Pct,1,0.34664000388249566,63
+Powertrain Components,Industrial_Util_Rate_Pct,2,0.3550415037851107,63
+Powertrain Components,Industrial_Util_Rate_Pct,3,0.3711691431761579,63
+Powertrain Components,Industrial_Util_Rate_Pct,4,0.3960014072638912,63
+Powertrain Components,Industrial_Util_Rate_Pct,5,0.41422283603227045,63
+Powertrain Components,Industrial_Util_Rate_Pct,6,0.41129569503046387,63
+Powertrain Components,Industrial_Util_Rate_Pct,7,-0.12317847879123714,63
+Powertrain Components,Industrial_Util_Rate_Pct,8,-0.4086056436385884,63
+Powertrain Components,Industrial_Util_Rate_Pct,9,-0.5759051219571042,63
+Powertrain Components,Industrial_Util_Rate_Pct,10,-0.46540479623013814,63
+Powertrain Components,Industrial_Util_Rate_Pct,11,-0.39832017261089425,63
+Powertrain Components,Industrial_Util_Rate_Pct,12,-0.3512903996103638,63
+Powertrain Components,Fuel_Price_Index,0,-0.03664305700297301,63
+Powertrain Components,Fuel_Price_Index,1,0.03944253865558682,63
+Powertrain Components,Fuel_Price_Index,2,0.10294229193138406,63
+Powertrain Components,Fuel_Price_Index,3,0.1686882244839115,63
+Powertrain Components,Fuel_Price_Index,4,0.22035947556404228,63
+Powertrain Components,Fuel_Price_Index,5,0.26330958155357687,63
+Powertrain Components,Fuel_Price_Index,6,0.27820141794110825,63
+Powertrain Components,Fuel_Price_Index,7,0.1739109772045987,63
+Powertrain Components,Fuel_Price_Index,8,-0.026578383034164536,63
+Powertrain Components,Fuel_Price_Index,9,-0.2813698212033951,63
+Powertrain Components,Fuel_Price_Index,10,-0.4324656208606,63
+Powertrain Components,Fuel_Price_Index,11,-0.43542891815593265,63
+Powertrain Components,Fuel_Price_Index,12,-0.3846405114654774,63
+Powertrain Components,EV_Adoption_Index,0,0.19017446684516132,63
+Powertrain Components,EV_Adoption_Index,1,0.13703271095312675,63
+Powertrain Components,EV_Adoption_Index,2,0.10959648575407593,63
+Powertrain Components,EV_Adoption_Index,3,0.06860902599618687,63
+Powertrain Components,EV_Adoption_Index,4,0.013915207933388506,63
+Powertrain Components,EV_Adoption_Index,5,-0.05569419042104507,63
+Powertrain Components,EV_Adoption_Index,6,-0.12819966855099021,63
+Powertrain Components,EV_Adoption_Index,7,-0.16082791712699193,63
+Powertrain Components,EV_Adoption_Index,8,-0.15149133010012786,63
+Powertrain Components,EV_Adoption_Index,9,-0.1184259624008921,63
+Powertrain Components,EV_Adoption_Index,10,-0.07447359596197714,63
+Powertrain Components,EV_Adoption_Index,11,-0.08321122880100566,63
+Powertrain Components,EV_Adoption_Index,12,-0.10139903914417957,63
+Precision Machined Parts,ISM_Manufacturing_PMI,0,0.6045040045925498,63
+Precision Machined Parts,ISM_Manufacturing_PMI,1,0.6103472040110415,63
+Precision Machined Parts,ISM_Manufacturing_PMI,2,0.5974155614241735,63
+Precision Machined Parts,ISM_Manufacturing_PMI,3,0.572506005926334,63
+Precision Machined Parts,ISM_Manufacturing_PMI,4,0.5864711838614463,63
+Precision Machined Parts,ISM_Manufacturing_PMI,5,0.5363068212729573,63
+Precision Machined Parts,ISM_Manufacturing_PMI,6,0.45506676384017153,63
+Precision Machined Parts,ISM_Manufacturing_PMI,7,0.2014861921713699,63
+Precision Machined Parts,ISM_Manufacturing_PMI,8,-0.14826188346804783,63
+Precision Machined Parts,ISM_Manufacturing_PMI,9,-0.2824233392138922,63
+Precision Machined Parts,ISM_Manufacturing_PMI,10,-0.2691250834595546,63
+Precision Machined Parts,ISM_Manufacturing_PMI,11,-0.17848590515254056,63
+Precision Machined Parts,ISM_Manufacturing_PMI,12,-0.24488362413305959,63
+Precision Machined Parts,Auto_Production_YoY_Pct,0,0.17997925183287872,63
+Precision Machined Parts,Auto_Production_YoY_Pct,1,0.32402947129744186,63
+Precision Machined Parts,Auto_Production_YoY_Pct,2,0.44115732160610954,63
+Precision Machined Parts,Auto_Production_YoY_Pct,3,0.42610061005245936,63
+Precision Machined Parts,Auto_Production_YoY_Pct,4,0.325161629871804,63
+Precision Machined Parts,Auto_Production_YoY_Pct,5,0.1933388480466882,63
+Precision Machined Parts,Auto_Production_YoY_Pct,6,0.1302867443984807,63
+Precision Machined Parts,Auto_Production_YoY_Pct,7,0.023448184432173298,63
+Precision Machined Parts,Auto_Production_YoY_Pct,8,-0.0752638698474849,63
+Precision Machined Parts,Auto_Production_YoY_Pct,9,-0.11759157630187406,63
+Precision Machined Parts,Auto_Production_YoY_Pct,10,-0.10454978158994435,63
+Precision Machined Parts,Auto_Production_YoY_Pct,11,-0.115799767457552,63
+Precision Machined Parts,Auto_Production_YoY_Pct,12,-0.20599999567559393,63
+Precision Machined Parts,Vehicle_Inventory_Days,0,-0.030824361877522643,63
+Precision Machined Parts,Vehicle_Inventory_Days,1,-0.03975312740095723,63
+Precision Machined Parts,Vehicle_Inventory_Days,2,-0.012371169493692023,63
+Precision Machined Parts,Vehicle_Inventory_Days,3,0.009120121087674323,63
+Precision Machined Parts,Vehicle_Inventory_Days,4,0.050790620469544294,63
+Precision Machined Parts,Vehicle_Inventory_Days,5,0.11561825251719553,63
+Precision Machined Parts,Vehicle_Inventory_Days,6,-0.005236193003430308,63
+Precision Machined Parts,Vehicle_Inventory_Days,7,-0.16586529638105668,63
+Precision Machined Parts,Vehicle_Inventory_Days,8,-0.19334348495020295,63
+Precision Machined Parts,Vehicle_Inventory_Days,9,-0.018389141985418557,63
+Precision Machined Parts,Vehicle_Inventory_Days,10,0.2501310497436709,63
+Precision Machined Parts,Vehicle_Inventory_Days,11,0.36100739126447073,63
+Precision Machined Parts,Vehicle_Inventory_Days,12,0.34398603902253044,63
+Precision Machined Parts,Raw_Material_Cost_Index,0,-0.010342244491139912,63
+Precision Machined Parts,Raw_Material_Cost_Index,1,-0.07145569779812147,63
+Precision Machined Parts,Raw_Material_Cost_Index,2,-0.03487483050026676,63
+Precision Machined Parts,Raw_Material_Cost_Index,3,-0.020684334414471834,63
+Precision Machined Parts,Raw_Material_Cost_Index,4,0.02049313709132159,63
+Precision Machined Parts,Raw_Material_Cost_Index,5,-0.005960520237379707,63
+Precision Machined Parts,Raw_Material_Cost_Index,6,0.0026251506882505114,63
+Precision Machined Parts,Raw_Material_Cost_Index,7,-0.07087669619378818,63
+Precision Machined Parts,Raw_Material_Cost_Index,8,-0.07021767350880677,63
+Precision Machined Parts,Raw_Material_Cost_Index,9,-0.09562209869500833,63
+Precision Machined Parts,Raw_Material_Cost_Index,10,-0.08339034452999629,63
+Precision Machined Parts,Raw_Material_Cost_Index,11,-0.11270028887525317,63
+Precision Machined Parts,Raw_Material_Cost_Index,12,-0.17448464603975736,63
+Precision Machined Parts,New_Vehicle_Orders_Index,0,0.2875326492495144,63
+Precision Machined Parts,New_Vehicle_Orders_Index,1,0.42972865235858976,63
+Precision Machined Parts,New_Vehicle_Orders_Index,2,0.5321220473750714,63
+Precision Machined Parts,New_Vehicle_Orders_Index,3,0.6202255950627555,63
+Precision Machined Parts,New_Vehicle_Orders_Index,4,0.6101619497707669,63
+Precision Machined Parts,New_Vehicle_Orders_Index,5,0.5750447067099758,63
+Precision Machined Parts,New_Vehicle_Orders_Index,6,0.5052928310505108,63
+Precision Machined Parts,New_Vehicle_Orders_Index,7,0.23550594716704387,63
+Precision Machined Parts,New_Vehicle_Orders_Index,8,-0.1452620156686742,63
+Precision Machined Parts,New_Vehicle_Orders_Index,9,-0.35198151480442236,63
+Precision Machined Parts,New_Vehicle_Orders_Index,10,-0.3687673693910761,63
+Precision Machined Parts,New_Vehicle_Orders_Index,11,-0.31077700887313237,63
+Precision Machined Parts,New_Vehicle_Orders_Index,12,-0.3199656032504468,63
+Precision Machined Parts,Industrial_Util_Rate_Pct,0,0.5024277615130015,63
+Precision Machined Parts,Industrial_Util_Rate_Pct,1,0.47147954414580234,63
+Precision Machined Parts,Industrial_Util_Rate_Pct,2,0.46083452438556355,63
+Precision Machined Parts,Industrial_Util_Rate_Pct,3,0.43999304598847144,63
+Precision Machined Parts,Industrial_Util_Rate_Pct,4,0.4342348544334437,63
+Precision Machined Parts,Industrial_Util_Rate_Pct,5,0.42441946386397256,63
+Precision Machined Parts,Industrial_Util_Rate_Pct,6,0.3870672866112844,63
+Precision Machined Parts,Industrial_Util_Rate_Pct,7,-0.17135142764046865,63
+Precision Machined Parts,Industrial_Util_Rate_Pct,8,-0.43263629232423473,63
+Precision Machined Parts,Industrial_Util_Rate_Pct,9,-0.5336562667084495,63
+Precision Machined Parts,Industrial_Util_Rate_Pct,10,-0.3897887397067894,63
+Precision Machined Parts,Industrial_Util_Rate_Pct,11,-0.3270730559240399,63
+Precision Machined Parts,Industrial_Util_Rate_Pct,12,-0.34902297755188044,63
+Precision Machined Parts,Fuel_Price_Index,0,-0.04234845416973777,63
+Precision Machined Parts,Fuel_Price_Index,1,-0.10924652171240436,63
+Precision Machined Parts,Fuel_Price_Index,2,-0.16450377307422204,63
+Precision Machined Parts,Fuel_Price_Index,3,-0.1460668539862879,63
+Precision Machined Parts,Fuel_Price_Index,4,-0.07762753460445064,63
+Precision Machined Parts,Fuel_Price_Index,5,0.020320527694349375,63
+Precision Machined Parts,Fuel_Price_Index,6,0.09634744814720546,63
+Precision Machined Parts,Fuel_Price_Index,7,0.053707700760447986,63
+Precision Machined Parts,Fuel_Price_Index,8,-0.08372694247773285,63
+Precision Machined Parts,Fuel_Price_Index,9,-0.25083844838894664,63
+Precision Machined Parts,Fuel_Price_Index,10,-0.3433042320538184,63
+Precision Machined Parts,Fuel_Price_Index,11,-0.30219342192752163,63
+Precision Machined Parts,Fuel_Price_Index,12,-0.2504418292961931,63
+Precision Machined Parts,EV_Adoption_Index,0,0.24973483970876179,63
+Precision Machined Parts,EV_Adoption_Index,1,0.2162194428966165,63
+Precision Machined Parts,EV_Adoption_Index,2,0.18762934000629924,63
+Precision Machined Parts,EV_Adoption_Index,3,0.10789923618893905,63
+Precision Machined Parts,EV_Adoption_Index,4,0.007612743624546716,63
+Precision Machined Parts,EV_Adoption_Index,5,-0.08260403680735895,63
+Precision Machined Parts,EV_Adoption_Index,6,-0.14993141655913836,63
+Precision Machined Parts,EV_Adoption_Index,7,-0.16966045010794903,63
+Precision Machined Parts,EV_Adoption_Index,8,-0.16849721153626324,63
+Precision Machined Parts,EV_Adoption_Index,9,-0.14069702928794967,63
+Precision Machined Parts,EV_Adoption_Index,10,-0.11820958101999571,63
+Precision Machined Parts,EV_Adoption_Index,11,-0.15598505042783498,63
+Precision Machined Parts,EV_Adoption_Index,12,-0.22552861579664496,63
+Thermal Management,ISM_Manufacturing_PMI,0,0.5007268805980242,63
+Thermal Management,ISM_Manufacturing_PMI,1,0.4986599438714496,63
+Thermal Management,ISM_Manufacturing_PMI,2,0.4666073395615314,63
+Thermal Management,ISM_Manufacturing_PMI,3,0.4361118861708556,63
+Thermal Management,ISM_Manufacturing_PMI,4,0.4103495563478067,63
+Thermal Management,ISM_Manufacturing_PMI,5,0.3331577614311125,63
+Thermal Management,ISM_Manufacturing_PMI,6,0.23723334491456124,63
+Thermal Management,ISM_Manufacturing_PMI,7,0.020070240319008812,63
+Thermal Management,ISM_Manufacturing_PMI,8,-0.24079576533161715,63
+Thermal Management,ISM_Manufacturing_PMI,9,-0.3195603906440834,63
+Thermal Management,ISM_Manufacturing_PMI,10,-0.31022041720487215,63
+Thermal Management,ISM_Manufacturing_PMI,11,-0.27501461665276866,63
+Thermal Management,ISM_Manufacturing_PMI,12,-0.3960177516565799,63
+Thermal Management,Auto_Production_YoY_Pct,0,0.2569490440210621,63
+Thermal Management,Auto_Production_YoY_Pct,1,0.47609625731242333,63
+Thermal Management,Auto_Production_YoY_Pct,2,0.6175069202403484,63
+Thermal Management,Auto_Production_YoY_Pct,3,0.5642431547485811,63
+Thermal Management,Auto_Production_YoY_Pct,4,0.3963227077498935,63
+Thermal Management,Auto_Production_YoY_Pct,5,0.19771506909422656,63
+Thermal Management,Auto_Production_YoY_Pct,6,0.0980454469779057,63
+Thermal Management,Auto_Production_YoY_Pct,7,-0.011656134929035255,63
+Thermal Management,Auto_Production_YoY_Pct,8,-0.08071540289145437,63
+Thermal Management,Auto_Production_YoY_Pct,9,-0.11200940253427653,63
+Thermal Management,Auto_Production_YoY_Pct,10,-0.1234725868225841,63
+Thermal Management,Auto_Production_YoY_Pct,11,-0.19519066858688325,63
+Thermal Management,Auto_Production_YoY_Pct,12,-0.3417543646347305,63
+Thermal Management,Vehicle_Inventory_Days,0,0.07951667464095549,63
+Thermal Management,Vehicle_Inventory_Days,1,0.09421049336825722,63
+Thermal Management,Vehicle_Inventory_Days,2,0.16057998818009508,63
+Thermal Management,Vehicle_Inventory_Days,3,0.20332257693436398,63
+Thermal Management,Vehicle_Inventory_Days,4,0.25252054652569306,63
+Thermal Management,Vehicle_Inventory_Days,5,0.2856168504334521,63
+Thermal Management,Vehicle_Inventory_Days,6,0.14227957567391605,63
+Thermal Management,Vehicle_Inventory_Days,7,-0.03138171741227111,63
+Thermal Management,Vehicle_Inventory_Days,8,-0.06742430376087355,63
+Thermal Management,Vehicle_Inventory_Days,9,0.07725732459978481,63
+Thermal Management,Vehicle_Inventory_Days,10,0.2923733283505944,63
+Thermal Management,Vehicle_Inventory_Days,11,0.38499284243540344,63
+Thermal Management,Vehicle_Inventory_Days,12,0.37172981542768724,63
+Thermal Management,Raw_Material_Cost_Index,0,-0.06077252145376039,63
+Thermal Management,Raw_Material_Cost_Index,1,-0.15849826552430143,63
+Thermal Management,Raw_Material_Cost_Index,2,-0.17489627032437066,63
+Thermal Management,Raw_Material_Cost_Index,3,-0.2307127341530264,63
+Thermal Management,Raw_Material_Cost_Index,4,-0.2242852009817987,63
+Thermal Management,Raw_Material_Cost_Index,5,-0.2864282396208519,63
+Thermal Management,Raw_Material_Cost_Index,6,-0.3217616836058217,63
+Thermal Management,Raw_Material_Cost_Index,7,-0.42156983380878643,63
+Thermal Management,Raw_Material_Cost_Index,8,-0.38745494138844866,63
+Thermal Management,Raw_Material_Cost_Index,9,-0.33846963125149776,63
+Thermal Management,Raw_Material_Cost_Index,10,-0.250912844104138,63
+Thermal Management,Raw_Material_Cost_Index,11,-0.2406973439063165,63
+Thermal Management,Raw_Material_Cost_Index,12,-0.24511720476552973,63
+Thermal Management,New_Vehicle_Orders_Index,0,0.20114327188707265,63
+Thermal Management,New_Vehicle_Orders_Index,1,0.31343333728588485,63
+Thermal Management,New_Vehicle_Orders_Index,2,0.39356036228061364,63
+Thermal Management,New_Vehicle_Orders_Index,3,0.4580046198107052,63
+Thermal Management,New_Vehicle_Orders_Index,4,0.4070649771623268,63
+Thermal Management,New_Vehicle_Orders_Index,5,0.3402709708658162,63
+Thermal Management,New_Vehicle_Orders_Index,6,0.2562044027756748,63
+Thermal Management,New_Vehicle_Orders_Index,7,0.023296194829737493,63
+Thermal Management,New_Vehicle_Orders_Index,8,-0.2536961946849918,63
+Thermal Management,New_Vehicle_Orders_Index,9,-0.3776721370800654,63
+Thermal Management,New_Vehicle_Orders_Index,10,-0.39063459622308877,63
+Thermal Management,New_Vehicle_Orders_Index,11,-0.3713645788226794,63
+Thermal Management,New_Vehicle_Orders_Index,12,-0.42611511131145546,63
+Thermal Management,Industrial_Util_Rate_Pct,0,0.22709279275328495,63
+Thermal Management,Industrial_Util_Rate_Pct,1,0.19494473750769734,63
+Thermal Management,Industrial_Util_Rate_Pct,2,0.1915529276683297,63
+Thermal Management,Industrial_Util_Rate_Pct,3,0.1976254199720048,63
+Thermal Management,Industrial_Util_Rate_Pct,4,0.20620425940039944,63
+Thermal Management,Industrial_Util_Rate_Pct,5,0.2019005528439852,63
+Thermal Management,Industrial_Util_Rate_Pct,6,0.16298899838859368,63
+Thermal Management,Industrial_Util_Rate_Pct,7,-0.26764750544947974,63
+Thermal Management,Industrial_Util_Rate_Pct,8,-0.410849022555053,63
+Thermal Management,Industrial_Util_Rate_Pct,9,-0.4640028736688315,63
+Thermal Management,Industrial_Util_Rate_Pct,10,-0.3417327113505801,63
+Thermal Management,Industrial_Util_Rate_Pct,11,-0.32562208125828385,63
+Thermal Management,Industrial_Util_Rate_Pct,12,-0.35845795734360647,63
+Thermal Management,Fuel_Price_Index,0,-0.19072974705260973,63
+Thermal Management,Fuel_Price_Index,1,-0.25913439042340414,63
+Thermal Management,Fuel_Price_Index,2,-0.2951378258334074,63
+Thermal Management,Fuel_Price_Index,3,-0.2519040231582498,63
+Thermal Management,Fuel_Price_Index,4,-0.1725286578834117,63
+Thermal Management,Fuel_Price_Index,5,-0.07450897859420634,63
+Thermal Management,Fuel_Price_Index,6,-0.011001657615306292,63
+Thermal Management,Fuel_Price_Index,7,-0.07486029447395616,63
+Thermal Management,Fuel_Price_Index,8,-0.22918618489642692,63
+Thermal Management,Fuel_Price_Index,9,-0.36670703892616147,63
+Thermal Management,Fuel_Price_Index,10,-0.386440350343959,63
+Thermal Management,Fuel_Price_Index,11,-0.2838503847082914,63
+Thermal Management,Fuel_Price_Index,12,-0.19569553255321034,63
+Thermal Management,EV_Adoption_Index,0,0.03805942120776251,63
+Thermal Management,EV_Adoption_Index,1,0.04244029244904748,63
+Thermal Management,EV_Adoption_Index,2,0.03077690149683244,63
+Thermal Management,EV_Adoption_Index,3,-0.03483320834489519,63
+Thermal Management,EV_Adoption_Index,4,-0.10182940486518481,63
+Thermal Management,EV_Adoption_Index,5,-0.13861070942782489,63
+Thermal Management,EV_Adoption_Index,6,-0.1417547143862668,63
+Thermal Management,EV_Adoption_Index,7,-0.12973870633551313,63
+Thermal Management,EV_Adoption_Index,8,-0.11034754906637889,63
+Thermal Management,EV_Adoption_Index,9,-0.0961998602641536,63
+Thermal Management,EV_Adoption_Index,10,-0.08458127449615215,63
+Thermal Management,EV_Adoption_Index,11,-0.14126387879097968,63
+Thermal Management,EV_Adoption_Index,12,-0.21109984694118064,63
